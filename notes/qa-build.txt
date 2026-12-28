@@ -1,0 +1,16 @@
+build.mjs üzrə müstəqil yoxlamanın tapıntıları (2026-12-28, ikinci sessiya; build.mjs dəyişdirilməyib)
+
+1. XƏTA: `node tools/build.mjs x --dry` 49 klubla "Error: milli 10 23" ilə dayanır.
+   Səbəb: sətir 79, boş yerləri `avail`-dən dolduran dövr `all`-da artıq olan indeksi yoxlamır.
+   Nümunə: milli 10-da köhnə oyunçu 253 həm `old` kimi, həm də `avail`-dən ikinci dəfə əlavə olunur (L-də 253 iki dəfə).
+   Düzəliş: dövrün şərtinə `&& !all.some((x) => x.idx === i)` əlavə etmək.
+   Əlavə risk: həmin dövr `avail`-dən istənilən oyunçunu götürüb millət baytını (112) dəyişir; götürülən indeks
+   başqa millinin köhnə heyətində ola bilər (nümunədə 273). Başqa millilərin `oldN` indekslərini istisna etmək lazımdır.
+2. Sığma: #46 üçün ehtiyat azdır. Ölçmə (oyunçu sayı -> #46 istifadə / tutum 359984):
+   0 -> 359072, 99 -> 359152, 201 -> 359280, 308 -> 359296, 362 -> 359328, 520 -> 359296. #47 isə azalır (358368 -> 357664).
+   Hələlik düz gedir, amma ehtiyat cəmi ~650 baytdır; 126 klubla yenidən ölçülməlidir.
+3. Klub faylları: notes/qa-clubs.txt (node tools/qa-clubs.mjs ilə yenilənir, yalnız oxuyur).
+
+DÜZƏLDİLDİ (2026-12-28, istifadəçinin icazəsi ilə): build.mjs-də `oldNat` çoxluğu əlavə olundu; doldurucu dövr artıq heç bir
+millinin köhnə heyətindən oyunçu götürmür (təkrar da, başqa millinin oyunçusunun millətinin dəyişməsi də aradan qalxır).
+126 klubla `--dry` keçir: 3554 oyunçu, 98-i əvvəlki yazısı ilə, boş qalan yazı 24; #46 354576 / 359984, #47 353120 / 359888 (sığır).

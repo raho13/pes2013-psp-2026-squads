@@ -1,0 +1,16 @@
+# Built ISO images
+build/
+*.iso
+*.cso
+
+# Original game image and save data (never distributed)
+original/
+
+# Files extracted from the game
+work/
+notes/logos/
+
+# Download cache and intermediate copies
+data/cache/
+data/clubs-backup/
+data/squads-partial.json

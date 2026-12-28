@@ -1,0 +1,422 @@
+Yoxlama: 2026-12-28T13:42:53.771Z  hazır klub 126/126, xəbərdarlıq 171
+Miqyas: 2012 elit ortası 78.1, aşağı top-5 ortası 72.1
+
+sıra  klub                              oyunçu  təxmini çəki  XI ortası  yayılma  xəbərdarlıq
+  0   Arsenal F.C.                        24           0       79.3      6.7       1
+  1   Aston Villa F.C.                    27           5       76.1      5.1       2
+  2   Chelsea F.C.                        26           1       77.8      6.3       1
+  3   Everton F.C.                        22           0       75.5      5.7       1
+  4   Fulham F.C.                         25           0       74.5      5.5       1
+  5   Liverpool F.C.                      27           0       77.8      6.9       1
+  6   Manchester City F.C.                24           0       79.0      7.0       3
+  7   Manchester United F.C.              26           1       77.7      6.2       1
+  8   Newcastle United F.C.               25           3       75.4      5.9       0
+  9   AFC Bournemouth                     27           1       75.5      5.3       1
+ 10   Brentford F.C.                      27           0       75.3      5.4       0
+ 11   Brighton & Hove Albion F.C.         28           0       76.4      5.2       2
+ 12   Coventry City F.C.                  28           5       73.1      6.3       0
+ 13   Crystal Palace F.C.                 26           0       74.3      6.3       1
+ 14   Sunderland A.F.C.                   28           4       74.9      6.3       2
+ 15   Hull City A.F.C.                    28           0       73.0      6.2       0
+ 16   Tottenham Hotspur F.C.              28           2       76.9      5.6       1
+ 17   Ipswich Town F.C.                   27           0       73.6      6.2       4
+ 18   Leeds United F.C.                   23           0       74.8      5.3       1
+ 19   Nottingham Forest F.C.              24           0       75.7      5.7       0
+ 20   Angers SCO                          22           3       71.6      5.7       3
+ 21   AJ Auxerre                          25           2       72.6      4.8       3
+ 22   Le Havre AC                         26           5       71.7      5.4       2
+ 23   Stade Brestois 29                   23           2       74.3      5.4       1
+ 24   Le Mans FC                          26           7       72.3      4.7       3
+ 25   Lille OSC                           25           2       74.9      5.7       0
+ 26   FC Lorient                          26           6       72.7      5.2       1
+ 27   Olympique Lyonnais                  25           4       75.5      5.4       1
+ 28   Olympique de Marseille              24           2       75.7      5.4       2
+ 29   RC Lens                             27           1       75.4      5.3       1
+ 30   AS Monaco FC                        26           3       75.8      5.8       0
+ 31   OGC Nice                            27           3       73.5      6.1       2
+ 32   Paris Saint-Germain FC              24           1       81.2      6.3       3
+ 33   Stade de Reims                      24           1       71.7      5.3       1
+ 34   Stade Rennais FC                    25           1       75.5      5.7       0
+ 35   AS Saint-Étienne                    23           8       73.3      5.1       0
+ 36   Paris FC                            25           3       74.1      5.9       3
+ 37   Toulouse FC                         24           3       73.0      4.8       1
+ 38   ES Troyes AC                        23           4       72.5      5.0       3
+ 39   RC Strasbourg Alsace                27           1       73.9      4.8       2
+ 40   Atalanta BC                         24           1       75.9      5.3       1
+ 41   Bologna FC 1909                     28           4       75.0      5.1       1
+ 42   Cagliari Calcio                     28           2       72.9      5.4       4
+ 43   Como 1907                           27           0       77.0      6.0       2
+ 44   Frosinone Calcio                    27           0       73.3      5.3       1
+ 45   ACF Fiorentina                      23           2       74.0      5.5       1
+ 46   Genoa CFC                           27           3       73.6      5.2       0
+ 47   Inter Milan                         24           0       79.0      6.5       0
+ 48   Juventus FC                         28           0       76.3      6.0       0
+ 49   SS Lazio                            26           1       75.5      5.6       0
+ 50   AC Milan                            26           1       76.2      6.6       2
+ 51   SSC Napoli                          26           1       76.0      6.9       3
+ 52   US Lecce                            27           1       72.2      4.5       2
+ 53   Parma Calcio 1913                   26           1       72.8      5.9       3
+ 54   AC Monza                            27           0       73.0      4.7       1
+ 55   AS Roma                             24           2       77.2      6.5       1
+ 56   US Sassuolo Calcio                  28           0       74.0      6.5       1
+ 57   Venezia FC                          28           2       73.1      5.3       1
+ 58   Torino FC                           27           1       73.9      5.8       1
+ 59   Udinese Calcio                      27           3       74.9      5.1       2
+ 60   ADO Den Haag                        25           2       71.0      5.0       1
+ 61   AFC Ajax                            27           3       73.9      6.0       1
+ 62   AZ Alkmaar                          27           2       74.2      5.1       1
+ 63   Feyenoord                           27           4       74.1      5.2       0
+ 64   FC Groningen                        23           5       73.2      4.3       3
+ 65   SC Heerenveen                       24           5       72.6      5.2       2
+ 66   SC Cambuur                          25           5       72.1      5.0       4
+ 67   Excelsior Rotterdam                 23           4       71.4      5.2       0
+ 68   NEC Nijmegen                        24           4       73.1      5.4       1
+ 69   PSV Eindhoven                       28           2       75.7      5.5       4
+ 70   Fortuna Sittard                     23           2       71.3      5.0       2
+ 71   Go Ahead Eagles                     25           6       71.9      5.1       4
+ 72   FC Twente                           25           4       73.5      5.3       4
+ 73   FC Utrecht                          27           5       73.1      5.0       3
+ 74   Sparta Rotterdam                    24           6       71.1      4.9       0
+ 75   SC Telstar                          24          11       71.3      4.0       1
+ 76   Willem II Tilburg                   26           4       71.0      4.6       4
+ 77   PEC Zwolle                          24           3       71.0      5.0       1
+ 78   Athletic Bilbao                     25           0       75.7      5.8       0
+ 79   Atlético Madrid                     24           1       79.1      5.4       0
+ 80   FC Barcelona                        26           2       79.5      7.1       2
+ 81   Real Betis                          25           0       75.9      6.0       0
+ 82   RC Celta de Vigo                    27           3       74.7      5.0       1
+ 83   Deportivo de A Coruña               26           1       73.9      5.7       2
+ 84   RCD Espanyol                        25           0       73.7      6.0       1
+ 85   Getafe CF                           24           0       73.7      4.7       0
+ 86   Deportivo Alavés                    25           2       74.2      4.8       1
+ 87   Levante UD                          25           3       73.0      4.7       3
+ 88   Málaga CF                           27           0       72.3      5.3       0
+ 89   Elche CF                            26           0       72.7      4.9       1
+ 90   CA Osasuna                          24           0       73.9      6.0       0
+ 91   Rayo Vallecano                      25           1       75.6      5.8       1
+ 92   Real Madrid CF                      26           0       79.9      7.5       7
+ 93   Real Sociedad                       24           0       76.1      6.2       0
+ 94   Sevilla FC                          25           2       74.6      5.0       3
+ 95   Valencia CF                         26           0       74.4      5.2       2
+ 96   Racing de Santander                 23           1       73.2      6.5       0
+ 97   Villarreal CF                       24           1       76.1      5.1       0
+ 98   R.S.C. Anderlecht                   27           1       74.1      4.4       3
+ 99   Club Brugge KV                      24           1       74.7      5.8       0
+100   GNK Dinamo Zagreb                   26           6       73.5      5.5       1
+101   SK Slavia Prague                    25          11       75.2      4.8       0
+102   F.C. Copenhagen                     23           2       72.8      5.0       1
+103   Viking FK                           27          11       74.1      4.5       1
+104   FC Bayern Munich                    24           0       79.4      7.5       1
+105   FC Schalke 04                       24           0       73.2      4.8       0
+106   AEK Athens F.C.                     26           0       74.3      5.3       0
+107   Olympiacos F.C.                     28           3       74.6      5.1       2
+108   Borussia Dortmund                   26           0       76.7      6.0       1
+109   PAOK FC                             28           0       74.4      5.3       2
+110   ŠK Slovan Bratislava                27           7       72.7      4.6       2
+111   S.L. Benfica                        25           2       76.0      5.7       1
+112   S.C. Braga                          26           1       74.5      5.9       0
+113   FC Porto                            27           2       75.5      5.9       0
+114   Sporting CP                         28           3       77.0      5.2       1
+115   LASK                                25           4       72.5      5.3       1
+116   FK Bodø/Glimt                       22           3       75.7      5.6       1
+117   RB Leipzig                          26           0       76.1      6.0       0
+118   VfB Stuttgart                       28           1       75.5      5.8       2
+119   Celtic F.C.                         27           4       74.0      5.7       1
+120   Sabah FK (Azerbaijan)               25           9       72.8      4.9       3
+121   Beşiktaş J.K.                       26           1       74.6      6.1       1
+122   Fenerbahçe S.K. (football)          26           3       75.9      6.5       1
+123   Galatasaray S.K. (football)         27           2       77.5      6.5       2
+124   FC Shakhtar Donetsk                 28           1       74.6      4.7       1
+125   FC Dynamo Kyiv                      28           5       73.7      5.5       0
+
+! = baxılmalı, ? = məlumat (yeni transfer ola bilər)
+
+0 Arsenal F.C. (ARSENAL FC, 24 oyunçu)
+  ! MESLIER: 197 sm / 73 kq, BMI 18.8 (search)
+  ? Wikipedia heyətində tapılmadı (1): DOWMAN
+1 Aston Villa F.C. (ASTON VILLA FC, 27 oyunçu)
+  ! RUGGERI: 187 sm / 69 kq, BMI 19.7 (search)
+  ! ONANA: 195 sm / 76 kq, BMI 20.0 (search)
+2 Chelsea F.C. (CHELSEA FC, 26 oyunçu)
+  ! JOAO PEDRO: 186 sm / 69 kq, BMI 19.9 (search)
+3 Everton F.C. (EVERTON FC, 22 oyunçu)
+  ! GRAHAM: CF hücum 67
+  ? Wikipedia heyətində tapılmadı (1): GRAHAM
+4 Fulham F.C. (FULHAM FC, 25 oyunçu)
+  ! KING: boy 173, Wikipedia 172
+5 Liverpool F.C. (LIVERPOOL FC, 27 oyunçu)
+  ! LEONI: 196 sm / 76 kq, BMI 19.8 (search)
+6 Manchester City F.C. (MANCHESTER CITY, 24 oyunçu)
+  ! DONNARUMMA: 1 göstərici 95+ (6:95)
+  ! HAALAND: 4 göstərici 95+ (0:95 6:95 14:95 23:95)
+  ! DOKU: 1 göstərici 95+ (5:95)
+7 Manchester United F.C. (MANCHESTER UNITED, 26 oyunçu)
+  ! DORGU: 185 sm / 68 kq, BMI 19.9 (search)
+9 AFC Bournemouth (AFC BOURNEMOUTH, 27 oyunçu)
+  ! JUANLU: 186 sm / 68 kq, BMI 19.7 (search)
+11 Brighton & Hove Albion F.C. (BRIGHTON, 28 oyunçu)
+  ! MINTEH: 180 sm / 63 kq, BMI 19.4 (search)
+  ! OSMAN: 178 sm / 63 kq, BMI 19.9 (search)
+13 Crystal Palace F.C. (CRYSTAL PALACE, 26 oyunçu)
+  ! OSORIO: 184 sm / 67 kq, BMI 19.8 (search)
+14 Sunderland A.F.C. (SUNDERLAND AFC, 28 oyunçu)
+  ! ROEFS: 193 sm / 72 kq, BMI 19.3 (search)
+  ! METHALIE: 188 sm / 69 kq, BMI 19.5 (search)
+16 Tottenham Hotspur F.C. (TOTTENHAM HOTSPUR, 28 oyunçu)
+  ! MUDRYK: 175 sm / 61 kq, BMI 19.9 (search)
+17 Ipswich Town F.C. (IPSWICH TOWN, 27 oyunçu)
+  ! WALTON: 196 sm / 75 kq, BMI 19.5 (search)
+  ! J. TAYLOR: 185 sm / 68 kq, BMI 19.9 (search)
+  ! MEHMETI: 180 sm / 63 kq, BMI 19.4 (search)
+  ! MAEDA: 1 göstərici 95+ (3:95)
+18 Leeds United F.C. (LEEDS UNITED, 23 oyunçu)
+  ! LONGSTAFF: 180 sm / 63 kq, BMI 19.4 (search)
+20 Angers SCO (ANGERS SCO, 22 oyunçu)
+  ! BELKEBLA: doğum 1994-01-28, Wikipedia 2000-08-03
+  ! KALULU və RAOLISOA demək olar eynidir (orta fərq 1.04)
+  ! SIMBAKOLI və PETER demək olar eynidir (orta fərq 1.16)
+21 AJ Auxerre (AJ AUXERRE, 25 oyunçu)
+  ! PIEDFORT: 186 sm / 69 kq, BMI 19.9 (search)
+  ! RODIN: CF hücum 67
+  ! WEI XIANGXIN: CF hücum 64
+22 Le Havre AC (LE HAVRE AC, 26 oyunçu)
+  ! L. NDIAYE: boy 183, Wikipedia 179
+  ! L. NDIAYE: doğum 2005-07-16, Wikipedia 2001-12-11
+  ? Wikipedia heyətində tapılmadı (1): DONGOPANDJI
+23 Stade Brestois 29 (STADE BRESTOIS 29, 23 oyunçu)
+  ? Wikipedia heyətində tapılmadı (1): KANTE
+  ! əsas heyət düzülüşü qəribədir: GK CB DMF SB SB DMF AMF CMF WF WF CF
+24 Le Mans FC (LE MANS FC, 26 oyunçu)
+  ! QUARSHIE: doğum 1995-10-25, Wikipedia 1995-10-29
+  ! BOURABAA: doğum 2004-11-30, Wikipedia 2005-03-09
+  ! BOISSE və EYOUM demək olar eynidir (orta fərq 1.08)
+26 FC Lorient (FC LORIENT, 26 oyunçu)
+  ! AVOM: boy 173, Wikipedia 185
+27 Olympique Lyonnais (OLYMPIQUE LYONNAIS, 25 oyunçu)
+  ! KLUIVERT: 187 sm / 69 kq, BMI 19.7 (search)
+28 Olympique de Marseille (MARSEILLE, 24 oyunçu)
+  ! VAN NECK: 191 sm / 69 kq, BMI 18.9 (search)
+  ! WEAH: 182 sm / 66 kq, BMI 19.9 (search)
+29 RC Lens (RC LENS, 27 oyunçu)
+  ! SAGNAN və K. ANTONIO demək olar eynidir (orta fərq 1.16)
+31 OGC Nice (OGC NICE, 27 oyunçu)
+  ! KOUTOUNE: 177 sm / 62 kq, BMI 19.8 (search)
+  ! BOUDAOUI: 175 sm / 60 kq, BMI 19.6 (search)
+  ? Wikipedia heyətində tapılmadı (1): MANDZA
+32 Paris Saint-Germain FC (PARIS SAINT-GERMAIN, 24 oyunçu)
+  ! VITINHA: 1 göstərici 95+ (10:95)
+  ! FABIAN RUIZ: 189 sm / 70 kq, BMI 19.6 (search)
+  ! əsas heyətin ortası 81.2; 2012-nin elit klubları 78.1
+33 Stade de Reims (STADE DE REIMS, 24 oyunçu)
+  ! PARIS: CF hücum 67
+35 AS Saint-Étienne (AS SAINT-ETIENNE, 23 oyunçu)
+  ? Wikipedia heyətində tapılmadı (1): E. MENDY
+36 Paris FC (PARIS FC, 25 oyunçu)
+  ! MBOW: 192 sm / 73 kq, BMI 19.8 (search)
+  ! DE SMET: 183 sm / 64 kq, BMI 19.1 (search)
+  ! LEES-MELOU: 185 sm / 68 kq, BMI 19.9 (search)
+37 Toulouse FC (TOULOUSE FC, 24 oyunçu)
+  ? Wikipedia heyətində tapılmadı (1): MCKENZIE
+  ! VOSSAH və AMOUGOU demək olar eynidir (orta fərq 1.16)
+38 ES Troyes AC (ESTAC TROYES, 23 oyunçu)
+  ! PHLIPONEAU: 180 sm / 64 kq, BMI 19.8 (search)
+  ! IFNAOUI: 180 sm / 63 kq, BMI 19.4 (search)
+  ! BATOLA: CF hücum 67
+39 RC Strasbourg Alsace (RC STRASBOURG, 27 oyunçu)
+  ! HOGSBERG: 187 sm / 68 kq, BMI 19.4 (search)
+  ! D. WASHINGTON və S. MARA demək olar eynidir (orta fərq 0.84)
+40 Atalanta BC (ATALANTA BC, 24 oyunçu)
+  ! BERNASCONI: 190 sm / 72 kq, BMI 19.9 (search)
+41 Bologna FC 1909 (BOLOGNA FC 1909, 28 oyunçu)
+  ! ZORTEA: boy 175, Wikipedia 187
+42 Cagliari Calcio (CAGLIARI, 28 oyunçu)
+  ! FAZZINI: 178 sm / 62 kq, BMI 19.6 (search)
+  ! CIERVO: 190 sm / 70 kq, BMI 19.4 (search)
+  ! NZOLA: 185 sm / 91 kq, BMI 26.6 (search)
+  ! KEVIN CARLOS: 188 sm / 97 kq, BMI 27.4 (search)
+43 Como 1907 (COMO 1907, 27 oyunçu)
+  ! BUTEZ: 189 sm / 70 kq, BMI 19.6 (search)
+  ! J. RODRIGUEZ: 185 sm / 68 kq, BMI 19.9 (search)
+44 Frosinone Calcio (FROSINONE CALCIO, 27 oyunçu)
+  ! CALVANI: 190 sm / 70 kq, BMI 19.4 (search)
+45 ACF Fiorentina (ACF FIORENTINA, 23 oyunçu)
+  ! JOAO MARIO və PARISI demək olar eynidir (orta fərq 1.16)
+50 AC Milan (AC MILAN, 26 oyunçu)
+  ! F. TERRACCIANO: 186 sm / 68 kq, BMI 19.7 (search)
+  ! MODRIC: yaş 41.3
+51 SSC Napoli (SSC NAPOLI, 26 oyunçu)
+  ! BADIASHILE: 194 sm / 75 kq, BMI 19.9 (search)
+  ! MARIANUCCI: boy 186, Wikipedia 194
+  ! LUCCA: 201 sm / 80 kq, BMI 19.8 (search)
+52 US Lecce (US LECCE, 27 oyunçu)
+  ! DEMBELE: boy 185, Wikipedia 189
+  ! DEMBELE: 185 sm / 68 kq, BMI 19.9 (search)
+53 Parma Calcio 1913 (PARMA CALCIO 1913, 26 oyunçu)
+  ! DAFFARA: 194 sm / 75 kq, BMI 19.9 (search)
+  ! NDIAYE: 195 sm / 75 kq, BMI 19.7 (search)
+  ! ROMERO və FRIGAN demək olar eynidir (orta fərq 1.12)
+54 AC Monza (AC MONZA, 27 oyunçu)
+  ! ZIOLKOWSKI və KOUADIO demək olar eynidir (orta fərq 1.16)
+55 AS Roma (AS ROMA, 24 oyunçu)
+  ! MORA: 168 sm / 55 kq, BMI 19.5 (search)
+56 US Sassuolo Calcio (SASSUOLO, 28 oyunçu)
+  ! WALUKIEWICZ və LEYSEN demək olar eynidir (orta fərq 1.00)
+57 Venezia FC (VENEZIA FC, 28 oyunçu)
+  ! HELGASON: 187 sm / 66 kq, BMI 18.9 (search)
+58 Torino FC (TORINO FC, 27 oyunçu)
+  ! CACCIAMANI: boy 170, Wikipedia 175
+59 Udinese Calcio (UDINESE CALCIO, 27 oyunçu)
+  ! PADELLI: yaş 41.2
+  ! BERTOLA və PALMA demək olar eynidir (orta fərq 1.04)
+60 ADO Den Haag (ADO DEN HAAG, 25 oyunçu)
+  ! DE RUIJTER: doğum 2006-09-14, Wikipedia DF
+  ? Wikipedia heyətində tapılmadı (2): MULDER, WILHELM
+61 AFC Ajax (AFC AJAX, 27 oyunçu)
+  ! BOUNIDA: 179 sm / 62 kq, BMI 19.4 (search)
+62 AZ Alkmaar (AZ ALKMAAR, 27 oyunçu)
+  ! SMIT: 182 sm / 66 kq, BMI 19.9 (search)
+64 FC Groningen (FC GRONINGEN, 23 oyunçu)
+  ! PRINS: boy 173, Wikipedia 170
+  ! LAND: boy 168, Wikipedia 178
+  ? Wikipedia heyətində tapılmadı (2): STUBLJAR, EGGENS
+  ! əsas heyət düzülüşü qəribədir: GK CB SB SB SB DMF CMF WF CF AMF CF
+65 SC Heerenveen (SC HEERENVEEN, 24 oyunçu)
+  ! BRAUDE: boy 166, Wikipedia 174
+  ! BLADI: boy 177, Wikipedia 164
+  ? Wikipedia heyətində tapılmadı (2): EGBRING, COURTENS
+66 SC Cambuur (SC CAMBUUR, 25 oyunçu)
+  ! VAN DUIJL: 190 sm / 72 kq, BMI 19.9 (search)
+  ! KVAM: 180 sm / 60 kq, BMI 18.5 (search)
+  ! KOOISTRA: 176 sm / 60 kq, BMI 19.4 (search)
+  ? Wikipedia heyətində tapılmadı (5): EL ARGUIOUI, KVAM, APKAKOU, VISSER, COSTARELLI
+  ! BERKHOUT və VISSER demək olar eynidir (orta fərq 1.12)
+67 Excelsior Rotterdam (EXCELSIOR, 23 oyunçu)
+  ? Wikipedia heyətində tapılmadı (6): HOLLA, BIJL, TURAY, VAN VIANEN, GARDEN, GROEN
+68 NEC Nijmegen (NEC NIJMEGEN, 24 oyunçu)
+  ! KAPLAN: 190 sm / 72 kq, BMI 19.9 (search)
+  ? Wikipedia heyətində tapılmadı (2): TAHAUI, KERS
+69 PSV Eindhoven (PSV EINDHOVEN, 28 oyunçu)
+  ! GEERTRUIDA: CB hücum 69
+  ! TIL: SS müdafiə 60
+  ! MIJNANS: boy 190, Wikipedia 193
+  ! MIJNANS: 190 sm / 70 kq, BMI 19.4 (search)
+70 Fortuna Sittard (FORTUNA SITTARD, 23 oyunçu)
+  ! WYLIN: 180 sm / 63 kq, BMI 19.4 (search)
+  ! DE GROOT: boy 181, Wikipedia 173
+  ? Wikipedia heyətində tapılmadı (1): GBEMOU
+71 Go Ahead Eagles (GO AHEAD EAGLES, 25 oyunçu)
+  ! CILLESSEN: boy 185, Wikipedia CRO
+  ! CILLESSEN: doğum 1989-04-22, Wikipedia nl}}
+  ! TENGSTEDT: 187 sm / 68 kq, BMI 19.4 (search)
+  ! MARGARET: 191 sm / 71 kq, BMI 19.5 (search)
+  ? Wikipedia heyətində tapılmadı (3): JUKIC, WAAYERS, RAHMOUNI
+72 FC Twente (FC TWENTE, 25 oyunçu)
+  ! PASVEER: yaş 43.1
+  ! NIJSTAD: 195 sm / 75 kq, BMI 19.7 (search)
+  ! BRUNS: 185 sm / 68 kq, BMI 19.9 (search)
+  ? Wikipedia heyətində tapılmadı (1): BAWUAH
+  ! ROSIAK və KUROWSKI demək olar eynidir (orta fərq 0.96)
+73 FC Utrecht (FC UTRECHT, 27 oyunçu)
+  ! HOREMANS: 186 sm / 68 kq, BMI 19.7 (search)
+  ! ALARCON: boy 175, Wikipedia 181
+  ! PAREDES: 175 sm / 60 kq, BMI 19.6 (search)
+74 Sparta Rotterdam (SPARTA ROTTERDAM, 24 oyunçu)
+  ? Wikipedia heyətində tapılmadı (3): KUIPER, VERSCHUREN, VIANELLO
+75 SC Telstar (SC TELSTAR, 24 oyunçu)
+  ! PEERSMAN: 185 sm / 68 kq, BMI 19.9 (search)
+  ? Wikipedia heyətində tapılmadı (1): SEEDORF
+76 Willem II Tilburg (WILLEM II, 26 oyunçu)
+  ! HAEN: boy 183, Wikipedia 173
+  ! SCHUURMAN: 180 sm / 64 kq, BMI 19.8 (search)
+  ! OBI: 188 sm / 68 kq, BMI 19.2 (search)
+  ? Wikipedia heyətində tapılmadı (5): ZARROUK, VAN AALST, VAN LOON, LACHKAR, LEMMENS
+  ! CULUM və GURBUZ demək olar eynidir (orta fərq 1.00)
+77 PEC Zwolle (PEC ZWOLLE, 24 oyunçu)
+  ! CISSOKO: 188 sm / 67 kq, BMI 19.0 (search)
+  ? Wikipedia heyətində tapılmadı (3): VERDUIN, VAN DER HAAR, REIZIGER
+80 FC Barcelona (FC BARCELONA, 26 oyunçu)
+  ! LAMINE YAMAL: 3 göstərici 95+ (8:96 18:95 22:96)
+  ! ADEYEMI: 1 göstərici 95+ (4:95)
+82 RC Celta de Vigo (RC CELTA, 27 oyunçu)
+  ! RADU: 188 sm / 70 kq, BMI 19.8 (search)
+  ? Wikipedia heyətində tapılmadı (2): BURCIO, ARCOS
+83 Deportivo de A Coruña (DEPORTIVO LA CORUNA, 26 oyunçu)
+  ! QUAGLIATA: 180 sm / 63 kq, BMI 19.4 (search)
+  ! ADAMA TRAORE: 178 sm / 86 kq, BMI 27.1 (search)
+84 RCD Espanyol (RCD ESPANYOL, 25 oyunçu)
+  ! RIEDEL və DRKUSIC demək olar eynidir (orta fərq 0.72)
+86 Deportivo Alavés (DEPORTIVO ALAVES, 25 oyunçu)
+  ! SWIDERSKI: 190 sm / 72 kq, BMI 19.9 (search)
+87 Levante UD (LEVANTE UD, 25 oyunçu)
+  ! REQUENA: çəki "source" yazılıb, amma girişdə çəki yoxdur
+  ! MUSUAYI: çəki "source" yazılıb, amma girişdə çəki yoxdur
+  ! TOLJAN və MANU SANCHEZ demək olar eynidir (orta fərq 0.68)
+89 Elche CF (ELCHE CF, 26 oyunçu)
+  ! REVIVO: 185 sm / 68 kq, BMI 19.9 (search)
+91 Rayo Vallecano (RAYO VALLECANO, 25 oyunçu)
+  ! MUJAID: 185 sm / 92 kq, BMI 26.9 (search)
+92 Real Madrid CF (REAL MADRID CF, 26 oyunçu)
+  ! COURTOIS: 2 göstərici 95+ (1:95 6:95)
+  ! CAMAVINGA: 185 sm / 68 kq, BMI 19.9 (search)
+  ! VINICIUS JR: 2 göstərici 95+ (5:95 9:96)
+  ! VALVERDE: 1 göstərici 95+ (3:96)
+  ! MBAPPE: 6 göstərici 95+ (0:97 4:96 5:96 9:95 14:95 23:97)
+  ! T. ARNOLD: 1 göstərici 95+ (12:95)
+  ! əsas heyətin ortası 79.9; 2012-nin elit klubları 78.1
+94 Sevilla FC (SEVILLA FC, 25 oyunçu)
+  ! ALFON: 172 sm / 58 kq, BMI 19.6 (search)
+  ! GURIDI: 179 sm / 64 kq, BMI 20.0 (search)
+  ! FELIX CORREIA: 180 sm / 63 kq, BMI 19.4 (search)
+95 Valencia CF (VALENCIA CF, 26 oyunçu)
+  ! COPETE: 192 sm / 73 kq, BMI 19.8 (search)
+  ! PEPELU: qısa ad tam adla uyğun deyil (Jose Luis Garcia Vaya)
+  ? Wikipedia heyətində tapılmadı (1): OTORBI
+98 R.S.C. Anderlecht (RSC ANDERLECHT, 27 oyunçu)
+  ! M. KANA: 182 sm / 62 kq, BMI 18.7 (search)
+  ! LLANSANA: 183 sm / 64 kq, BMI 19.1 (search)
+  ! HEY və OMOBAMIDELE demək olar eynidir (orta fərq 1.16)
+100 GNK Dinamo Zagreb (DINAMO ZAGREB, 26 oyunçu)
+  ! KACAVENDA və IVANUSEC demək olar eynidir (orta fərq 1.04)
+102 F.C. Copenhagen (FC COPENHAGEN, 23 oyunçu)
+  ! MARKGRAF: boy 186, Wikipedia 179
+103 Viking FK (VIKING FK, 27 oyunçu)
+  ! D'AGOSTINO və POSTEMA demək olar eynidir (orta fərq 1.00)
+104 FC Bayern Munich (FC BAYERN MUNICH, 24 oyunçu)
+  ! KANE: 2 göstərici 95+ (0:95 14:96)
+107 Olympiacos F.C. (OLYMPIACOS FC, 28 oyunçu)
+  ! CHIQUINHO: qısa ad tam adla uyğun deyil (Francisco Leonel Lima Silva Machado)
+  ! JOTA SILVA: qısa ad tam adla uyğun deyil (Joao Pedro Ferreira da Silva)
+108 Borussia Dortmund (BORUSSIA DORTMUND, 26 oyunçu)
+  ! GADOU: 195 sm / 74 kq, BMI 19.5 (search)
+109 PAOK FC (PAOK FC, 28 oyunçu)
+  ! GIANNOULIS: boy 175, Wikipedia 178
+  ! CHATZIDIAKOS və DIEGO COSTA demək olar eynidir (orta fərq 1.12)
+110 ŠK Slovan Bratislava (SLOVAN BRATISLAVA, 27 oyunçu)
+  ! YIRAJANG: boy 184, Wikipedia 2004-11-12
+  ! YIRAJANG: doğum 2004-11-12, Wikipedia url=http://www.zpfutbal.sk/do-podbrezovej-prichadza-ala
+111 S.L. Benfica (SL BENFICA, 25 oyunçu)
+  ! KAMINSKI: 179 sm / 63 kq, BMI 19.7 (search)
+114 Sporting CP (SPORTING CP, 28 oyunçu)
+  ! IRANKUNDA: boy 175, Wikipedia 165
+115 LASK (LASK, 25 oyunçu)
+  ! HARAKATE: boy 180, Wikipedia 190
+116 FK Bodø/Glimt (FK BODO/GLIMT, 22 oyunçu)
+  ! HAIKIN: boy 185, Wikipedia 189
+118 VfB Stuttgart (VFB STUTTGART, 28 oyunçu)
+  ! UNDAV: 179 sm / 86 kq, BMI 26.8 (search)
+  ! HENDRIKS və JELTSCH demək olar eynidir (orta fərq 1.12)
+119 Celtic F.C. (CELTIC FC, 27 oyunçu)
+  ! CARTER-VICKERS: 185 sm / 92 kq, BMI 26.9 (search)
+120 Sabah FK (Azerbaijan) (SABAH FK, 25 oyunçu)
+  ! ISAYEV: 177 sm / 62 kq, BMI 19.8 (search)
+  ! ALMEIDA və MCCARTHY demək olar eynidir (orta fərq 0.96)
+  ! ALMEIDA və DASHDAMIROV demək olar eynidir (orta fərq 1.08)
+121 Beşiktaş J.K. (BESIKTAS, 26 oyunçu)
+  ! AKDAG: 192 sm / 72 kq, BMI 19.5 (search)
+122 Fenerbahçe S.K. (football) (FENERBAHCE SK, 26 oyunçu)
+  ! GUENDOUZI: 185 sm / 68 kq, BMI 19.9 (search)
+123 Galatasaray S.K. (football) (GALATASARAY SK, 27 oyunçu)
+  ! KARATAS: boy 182, Wikipedia title=Galatasaray'a genç sol bek
+  ! KARATAS: doğum 2003-01-16, Wikipedia author=
+124 FC Shakhtar Donetsk (SHAKHTAR DONETSK, 28 oyunçu)
+  ! PEDRINHO: qısa ad tam adla uyğun deyil (Pedro Victor Delmino da Silva)

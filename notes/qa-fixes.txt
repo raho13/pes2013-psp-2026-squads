@@ -1,0 +1,187 @@
+Wikipedia / FC 27 (bəzən FC 26) / eFootball ilə tutuşdurma, 2026-12-28. Format: id | ad | əvvəl boy/çəki -> indi | mənbələr
+
+TƏTBİQ OLUNDU (144)
+c1:SUZUKI | Zion Suzuki | 190/99 -> 190/91 | wiki null FC 190/91 eF null/null
+c2:ESTEVAO | Estêvão Willian | 178/62 -> 178/71 | wiki null FC 178/71 eF null/null
+c8:POPE | Nick Pope | 198/76 -> 198/90 | wiki 198 FC 199/90 eF null/null
+c12:GBOHO | Yann Gboho | 178/63 -> 178/67 | wiki null FC 177/67 eF null/null
+c15:CROOKS | Matt Crooks | 191/72 -> 191/80 | wiki null FC 192/80 eF 191/null
+c17:PALMER | Alex Palmer | 191/72 -> 191/85 | wiki 191 FC 191/85 eF null/null
+c20:EL OUAZZANI | Amine El Ouazzani | 188/80 -> 188/82 | wiki null FC 188/82 eF 188/78
+c22:JELERT | Elias Jelert | 178/62 -> 178/70 | wiki 178 FC 170/70 eF 178/68
+c23:MAGNETTI | Hugo Magnetti | 172/68 -> 172/75 | wiki 172 FC 172/75 eF 173/72
+c23:MBOUP | Pathé Mboup | 175/69 -> 175/65 | wiki null FC 175/65 eF 175/65
+c24:KOCIK | Nicolas Kocik | 193/86 -> 193/80 | wiki 193 FC 193/80 eF 193/80
+c24:VOYER | Harold Voyer | 182/66 -> 182/80 | wiki null FC 171/80 eF 186/77
+c24:BAMBA | Rayan Bamba | 185/78 -> 185/75 | wiki null FC 185/75 eF null/null
+c24:D. GUEYE | Dame Gueye | 176/71 -> 176/69 | wiki 176 FC 176/69 eF null/null
+c25:DIAOUNE | Soriba Diaoune | 174/58 -> 174/65 | wiki 174 FC 174/65 eF 177/64
+c26:AVOM | Arthur Avom | 185/75 -> 173/68 | wiki null FC 173/68 eF 173/72
+c26:M. KONE | Mamadou Kone | 180/73 -> 175/73 | wiki null FC 175/65 eF 175/72
+c27:DESCAMPS | Remy Descamps | 196/73 -> 196/82 | wiki 196 FC 196/82 eF 196/82
+c28:NNADI | Tochukwu Nnadi | 176/72 -> 176/67 | wiki null FC 176/67 eF 176/68
+c28:GOMES | Angel Gomes | 168/55 -> 168/62 | wiki null FC 168/62 eF 168/62
+c28:MMADI | Tadjidine Mmadi | 180/60 -> 180/70 | wiki 180 FC 180/70 eF null/null
+c30:BIERETH | Mika Biereth | 187/68 -> 187/78 | wiki null FC 187/78 eF 187/78
+c31:MANDZA | Xavier Junior Mandza Tsiendi | 185/77 -> 185/72 | wiki null FC 185/72 eF null/null
+c31:COULIBALY | Djibril Coulibaly | 190/80 -> 190/76 | wiki 190 FC 190/76 eF 190/77
+c33:GUINDO | Daouda Guindo | 183/66 -> 183/72 | wiki 183 FC 183/72 eF 183/70
+c33:MAMBUKU | Jean-Tryfose Mambuku | 179/72 -> 179/75 | wiki 179 FC 179/75 eF 180/78
+c34:SZYMANSKI | Sebastian Szymański | 174/59 -> 174/63 | wiki null FC 174/63 eF 174/60
+c34:DO MARCOLINO | Henrick Do Marcolino | 179/63 -> 179/69 | wiki 179 FC 179/null eF 178/69
+c35:SVETLIN | Tamar Svetlin | 177/71 -> 177/69 | wiki 177 FC 177/null eF null/69
+c37:NIFLORE | Mathys Niflore | 192/73 -> 192/80 | wiki 192 FC 192/80 eF 188/77
+c37:TAPE | Christ Tapé | 188/79 -> 188/80 | wiki 188 FC 188/80 eF null/null
+c37:FRANCIS | Abu Francis | 182/64 -> 182/72 | wiki 182 FC 184/72 eF 182/72
+c37:OPPONG | Sion Oppong | 180/72 -> 180/71 | wiki 180 FC 180/71 eF null/null
+c38:GOMIS | Iron Gomis | 182/66 -> 182/76 | wiki 182 FC 182/76 eF null/null
+c40:KESSIE | Franck Kessié | 183/90 -> 183/74 | wiki 183 FC 183/74 eF 183/74
+c48:KELLY | Lloyd Kelly | 190/70 -> 190/86 | wiki 190 FC 190/null eF 190/86
+c49:BELAHYANE | Reda Belahyane | 169/53 -> 169/66 | wiki 169 FC 169/null eF 173/66
+c51:MARIANUCCI | Luca Marianucci | 194/75 -> 186/75 | wiki 194 FC 186/75 eF 186/75
+c52:DEMBELE | Ali Dembélé | 189/68 -> 185/68 | wiki 189 FC 185/69 eF 185/69
+c52:PIEROTTI | Santiago Pierotti | 188/68 -> 188/83 | wiki 188 FC 189/83 eF 189/83
+c53:DAFFARA | Giovanni Daffara | 194/82 -> 194/75 | wiki 194 FC 194/75 eF 190/null
+c53:NDIAYE | Abdoulaye Ndiaye | 195/86 -> 195/75 | wiki 195 FC 185/75 eF 190/77
+c53:LONTANI | Simone Lontani | 181/73 -> 181/75 | wiki null FC 181/75 eF null/null
+c54:COLOMBO | Leonardo Colombo | 179/64 -> 179/75 | wiki 179 FC 179/75 eF 179/72
+c58:CACCIAMANI | Alessio Cacciamani | 175/67 -> 170/67 | wiki 175 FC 170/75 eF 170/58
+c60:MULDER | Pascal Mulder | 181/76 -> 181/78 | wiki null FC null/null eF 193/78
+c60:KILO | Juho Kilo | 178/72 -> 178/70 | wiki 178 FC 178/70 eF null/null
+c61:MARCOS LEONARDO | Marcos Leonardo | 177/84 -> 177/72 | wiki null FC 175/72 eF null/null
+c62:DE BUSSER | Jari De Busser | 190/83 -> 190/78 | wiki 190 FC 191/78 eF null/null
+c62:DIJKSTRA | Elijah Dijkstra | 172/66 -> 172/67 | wiki 172 FC 173/67 eF 172/64
+c62:OUFKIR | Ayoub Oufkir | 170/57 -> 170/66 | wiki 170 FC 170/66 eF 168/66
+c64:PRINS | Wouter Prins | 170/67 -> 173/65 | wiki 170 FC 173/65 eF 173/64
+c64:LAND | Tygo Land | 178/69 -> 168/69 | wiki 178 FC 168/60 eF 168/68
+c65:BRAUDE | Oliver Braude | 174/60 -> 166/60 | wiki 174 FC 166/60 eF 166/60
+c65:LINDAY | Marcus Linday | 189/80 -> 189/77 | wiki 189 FC 189/77 eF 186/77
+c66:JETTEN | Lucas Jetten | 170/55 -> 170/61 | wiki 170 FC 166/61 eF null/null
+c67:YEGOIAN | Irakli Yegoian | 168/64 -> 168/60 | wiki 168 FC 168/60 eF null/null
+c67:SLITI | Aymen Sliti | 179/70 -> 175/62 | wiki null FC 175/62 eF 175/63
+c67:DOMINGUEZ | Mario Dominguez | 175/70 -> 175/67 | wiki 175 FC 175/67 eF 175/70
+c69:MIJNANS | Sven Mijnans | 193/70 -> 190/70 | wiki 193 FC 190/70 eF 190/null
+c70:T ZAND | Shiloh 't Zand | 177/70 -> 177/68 | wiki null FC 177/68 eF null/null
+c71:DIRKSEN | Julius Dirksen | 185/78 -> 185/75 | wiki null FC 185/75 eF null/null
+c71:SURAY | Mathis Suray | 173/67 -> 173/65 | wiki null FC 173/65 eF null/null
+c72:NIJSTAD | Ruud Nijstad | 195/85 -> 195/75 | wiki null FC 193/75 eF null/null
+c72:ADELGAARD | Aske Adelgaard | 175/70 -> 175/66 | wiki null FC 175/66 eF null/null
+c72:ORJASAETER | Sondre Ørjasæter | 180/73 -> 180/70 | wiki null FC 180/70 eF null/null
+c73:ZAGRE | Arthur Zagré | 168/55 -> 168/60 | wiki null FC 168/60 eF null/null
+c73:ALARCON | Ángel Alarcón | 181/73 -> 175/67 | wiki 181 FC 175/67 eF 177/70
+c74:MARTES | Lushendry Martes | 180/72 -> 180/68 | wiki null FC 180/68 eF null/null
+c74:VAN CRUIJSEN | Robin van Cruijsen | 170/63 -> 170/67 | wiki 170 FC 178/67 eF null/null
+c74:VAN BERGEN | Mitchell van Bergen | 170/56 -> 170/62 | wiki null FC 170/62 eF null/null
+c75:SOUALHIA | Abdelnour Soualhia | 194/86 -> 194/91 | wiki null FC 194/91 eF null/null
+c75:THORISSON | Nökkvi Þeyr Þórisson | 188/81 -> 188/78 | wiki 188 FC 188/78 eF 188/81
+c75:VALK | Sem Valk | 195/76 -> 195/82 | wiki 195 FC 195/82 eF 195/82
+c75:MARTHA | Ar'jany Martha | 180/63 -> 180/67 | wiki 180 FC 180/67 eF 175/66
+c76:ZARROUK | Anass Zarrouk | 175/58 -> 175/72 | wiki null FC 175/72 eF 175/68
+c77:SOMMER | Tobias Sommer | 187/80 -> 187/75 | wiki 187 FC 181/75 eF 185/76
+c82:FEBAS | Aleix Febas | 172/59 -> 172/64 | wiki 172 FC 172/64 eF 172/64
+c82:ALVARO NUNEZ | Álvaro Núñez | 177/60 -> 177/64 | wiki 177 FC 177/64 eF 174/60
+c83:NSONGO | Bil Nsongo | 182/77 -> 182/78 | wiki 182 FC 185/78 eF null/null
+c85:VALOU | Jean Ives Valou | 188/97 -> 188/79 | wiki 188 FC 188/79 eF 188/79
+c86:KOSKI | Ville Koski | 185/79 -> 185/77 | wiki 185 FC 185/77 eF 185/78
+c86:ANGEL PEREZ | Ángel Pérez | 183/74 -> 183/78 | wiki 183 FC null/null eF 183/78
+c89:MORCILLO | Javi Morcillo | 183/74 -> 183/75 | wiki 183 FC 183/75 eF null/null
+c96:IKER LUQUE | Iker Luque | 168/63 -> 168/60 | wiki 168 FC 168/60 eF null/null
+c98:BIANCONE | Giulian Biancone | 187/80 -> 187/79 | wiki 187 FC 187/79 eF 187/79
+c98:AASGAARD | Thelo Aasgaard | 188/81 -> 188/72 | wiki null FC 188/72 eF null/null
+c99:LEE HAN-BEOM | Lee Han-beom | 190/72 -> 190/84 | wiki 190 FC 190/84 eF 190/84
+c100:VALINCIC | Moris Valinčić | 180/74 -> 180/80 | wiki 180 FC 180/80 eF null/null
+c100:GODA | Bruno Goda | 182/76 -> 182/79 | wiki 182 FC 182/79 eF null/null
+c100:STOJKOVIC | Luka Stojković | 182/73 -> 182/75 | wiki 182 FC 182/75 eF null/null
+c100:KACAVENDA | Lukas Kačavenda | 174/69 -> 174/72 | wiki null FC 174/72 eF null/null
+c100:D. RODRIGUEZ | Dani Rodríguez | 175/69 -> 175/62 | wiki 175 FC 170/62 eF null/null
+c100:ALMENA | Iker Almena | 178/63 -> 178/67 | wiki 178 FC 176/67 eF null/null
+c101:ISIFE | Samuel Isife | 174/69 -> 174/70 | wiki null FC 178/70 eF null/null
+c101:AYAOSI | Emmanuel Ayaosi | 172/67 -> 172/68 | wiki null FC 172/68 eF null/null
+c102:MARKGRAF | Ákos Markgráf | 179/74 -> 186/80 | wiki 179 FC 186/80 eF 186/78
+c103:STENSNESS | Gianni Stensness | 186/80 -> 186/82 | wiki 186 FC 186/82 eF null/null
+c103:BOTHEIM | Erik Botheim | 187/78 -> 187/70 | wiki 187 FC 187/70 eF null/null
+c106:KAIRINEN | Kaan Kairinen | 186/68 -> 186/81 | wiki null FC 185/null eF 186/81
+c109:GIANNOULIS | Dimitris Giannoulis | 178/62 -> 175/71 | wiki null FC 175/71 eF 175/71
+c110:MARCELLI | Nino Marcelli | 178/71 -> 178/70 | wiki 178 FC 178/70 eF null/null
+c114:IRANKUNDA | Nestory Irankunda | 165/73 -> 175/73 | wiki null FC 175/74 eF null/null
+c115:JUNGWIRTH | Lukas Jungwirth | 193/85 -> 193/78 | wiki 193 FC 193/78 eF null/null
+c116:HAIKIN | Nikita Haikin | 189/82 -> 185/82 | wiki 188 FC 185/74 eF 185/68
+c116:AUKLEND | Sondre Auklend | 172/66 -> 172/67 | wiki 172 FC 172/67 eF null/null
+c119:DONOVAN | Colby Donovan | 180/72 -> 180/76 | wiki 180 FC null/76 eF null/null
+c119:JOTA | Jota | 175/58 -> 175/67 | wiki null FC 175/67 eF null/null
+c119:DURAN | Camilo Durán | 178/75 -> 178/72 | wiki null FC 178/72 eF 178/72
+c121:KOKCU | Orkun Kökçü | 175/73 -> 175/68 | wiki null FC 175/68 eF null/null
+c122:CETIN | Tarık Çetin | 193/73 -> 193/86 | wiki 193 FC 193/86 eF 193/86
+c122:LUKAKU | Romelu Lukaku | 191/102 -> 191/94 | wiki null FC 191/94 eF null/null
+c123:BARDAKCI | Abdülkerim Bardakcı | 185/91 -> 185/80 | wiki 185 FC 185/80 eF null/null
+c123:UGOCHUKWU | Lesley Ugochukwu | 190/72 -> 190/88 | wiki null FC 191/88 eF null/null
+c123:AYDIN | Eyüp Aydın | 181/62 -> 181/80 | wiki 181 FC 181/80 eF null/null
+c125:THIARE | Aliou Thiaré | 194/85 -> 194/83 | wiki null FC null/83 eF null/null
+c125:VOLOSHYN | Nazar Voloshyn | 175/67 -> 175/62 | wiki null FC 175/62 eF null/null
+n2:TURITSOV | Ivan Turitsov | 178/73 -> 178/67 | wiki 178 FC null/null eF 170/67
+n2:VELKOVSKI | Dimitar Velkovski | 185/78 -> 185/68 | wiki 185 FC null/null eF 180/68
+n7:LAHTEENMAKI | Juho Lähteenmäki | 181/74 -> 181/67 | wiki 181 FC 175/67 eF null/null
+n7:WALTA | Leo Walta | 178/62 -> 170/67 | wiki 170 FC 170/67 eF 170/67
+n12:AZAZ | Finn Azaz | 185/68 -> 185/73 | wiki 185 FC 185/73 eF 185/73
+n13:NACHMIAS | Idan Nachmias | 192/84 -> 192/85 | wiki 192 FC 190/null eF 190/85
+n13:STOINOV | Nikita Stoinov | 192/85 -> 192/81 | wiki 192 FC 192/81 eF null/null
+n13:SHLOMO | Raz Shlomo | 188/81 -> 188/75 | wiki 188 FC 188/75 eF 188/72
+n13:DOR PERETZ | Dor Peretz | 185/78 -> 185/83 | wiki 185 FC null/null eF 185/83
+n13:ABU FANI | Mohammad Abu Fani | 169/65 -> 164/65 | wiki 169 FC 164/65 eF 164/62
+n16:P. CHARLES | Pierce Charles | 186/80 -> 186/72 | wiki 186 FC 185/72 eF null/null
+n16:PRICE | Isaac Price | 188/69 -> 188/75 | wiki 188 FC 193/75 eF 178/72
+n16:DONLEY | Jamie Donley | 183/76 -> 183/70 | wiki 183 FC 183/70 eF 183/70
+n16:MARSHALL | Callum Marshall | 181/75 -> 181/70 | wiki 181 FC 181/70 eF null/null
+n20:MIHAILA | Valentin Mihăilă | 177/60 -> 177/68 | wiki 178 FC 173/68 eF 180/71
+n21:KISLYAK | Matvey Kislyak | 177/71 -> 180/82 | wiki 180 FC 180/82 eF null/null
+n25:ELSNIK | Timi Max Elšnik | 182/74 -> 182/68 | wiki 182 FC null/null eF 182/68
+n35:M. ATTIA | Marwan Attia | 174/70 -> 170/58 | wiki 170 FC null/null eF 170/58
+n39:MWANZA | Willard Mwanza | 182/77 -> 182/80 | wiki 197 FC null/null eF 185/80
+n39:O. CHISALA | Obino Chisala | 180/75 -> 180/70 | wiki 180 FC null/null eF 180/70
+n41:JULIAN MARTINEZ | Julián Martínez | 185/78 -> 185/77 | wiki 185 FC null/null eF 185/77
+n41:MONCADA | Dereck Moncada | 178/71 -> 178/68 | wiki null FC 170/68 eF null/null
+n42:J. CORONA | Jesús Manuel Corona | 173/58 -> 173/66 | wiki 173 FC 173/66 eF 173/66
+n49:J. CACERES | Juan José Cáceres | 173/69 -> 173/62 | wiki null FC null/null eF 177/62
+n50:GRUBER | Fabio Gruber | 188/82 -> 188/74 | wiki 188 FC 188/74 eF null/null
+n53:ALEX YANG | Alex Yang | 179/72 -> 179/69 | wiki 179 FC 175/69 eF null/null
+n53:WANG YUDONG | Wang Yudong | 183/74 -> 183/68 | wiki 183 FC 183/68 eF null/null
+
+TƏTBİQ OLUNMADI (38)
+c1:MAATSEN çəki 70->68: FC 68 / eFootball 57 uyğun gəlmir
+c2:JOAO PEDRO çəki 69->82: FC 82 / eFootball 70 uyğun gəlmir
+c5:LEONI çəki 76->84: FC 84 / eFootball 79 uyğun gəlmir
+c18:LONGSTAFF çəki 63->74: FC 74 / eFootball 65 uyğun gəlmir
+c22:OUZIAD çəki 71->62: BMI 19.1
+c23:DOUMBIA çəki 61->53: BMI 18.3
+c25:GOFFI çəki 79->72: FC 72 / eFootball 77 uyğun gəlmir
+c26:M. KONE çəki 73->65: FC 65 / eFootball 72 uyğun gəlmir
+c27:KLUIVERT çəki 69->82: FC 82 / eFootball 70 uyğun gəlmir
+c36:MBOW çəki 73->82: FC 82 / eFootball 74 uyğun gəlmir
+c36:CAMARA çəki 76->70: FC 70 / eFootball 76 uyğun gəlmir
+c44:CALVANI çəki 70->75: FC 75 / eFootball 70 uyğun gəlmir
+c45:JOAO MARIO çəki 70->73: FC 73 / eFootball 66 uyğun gəlmir
+c51:BADIASHILE çəki 75->86: FC 86 / eFootball 75 uyğun gəlmir
+c58:CACCIAMANI çəki 67->75: FC 75 / eFootball 58 uyğun gəlmir
+c59:DAVIS çəki 84->68: FC 68 / eFootball 86 uyğun gəlmir
+c64:LAND çəki 69->60: FC 60 / eFootball 68 uyğun gəlmir
+c66:KOOISTRA çəki 60->68: FC 68 / eFootball 78 uyğun gəlmir
+c68:STORM çəki 71->78: FC 78 / eFootball 73 uyğun gəlmir
+c70:WYLIN çəki 63->68: FC 68 / eFootball 78 uyğun gəlmir
+c74:ZONNEVELD çəki 90->75: BMI 19.1
+c75:ALDERS çəki 73->60: BMI 18.7
+c76:OBI çəki 68->81: FC 81 / eFootball 68 uyğun gəlmir
+c83:QUAGLIATA çəki 63->69: FC 69 / eFootball 63 uyğun gəlmir
+c91:MUJAID çəki 92->88: FC 88 / eFootball 81 uyğun gəlmir
+c92:CAMAVINGA çəki 68->77: FC 77 / eFootball 68 uyğun gəlmir
+c94:GURIDI çəki 64->70: FC 70 / eFootball 64 uyğun gəlmir
+c101:CHALOUPEK çəki 82->68: FC 68 / eFootball 76 uyğun gəlmir
+c108:GADOU çəki 74->90: FC 90 / eFootball 82 uyğun gəlmir
+c111:KAMINSKI çəki 63->73: FC 73 / eFootball 68 uyğun gəlmir
+c116:HAIKIN çəki 82->74: FC 74 / eFootball 68 uyğun gəlmir
+c123:BATRAKOV çəki 66->70: FC 70 / eFootball 64 uyğun gəlmir
+n12:MOYLAN çəki 78->65: FC 65 / eFootball 78 uyğun gəlmir
+n20:BANCU çəki 75->72: FC 72 / eFootball 65 uyğun gəlmir
+n38:MBOKAZI çəki 75->86: BMI 27.5
+n41:DEIBY FLORES çəki 73->68: FC 68 / eFootball 82 uyğun gəlmir
+n56:KANNO çəki 71->67: FC 67 / eFootball 73 uyğun gəlmir
+n59:CACACE çəki 78->81: FC 81 / eFootball 66 uyğun gəlmir

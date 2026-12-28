@@ -1,0 +1,126 @@
+0|Arsenal F.C.|
+1|Aston Villa F.C.|
+2|Chelsea F.C.|
+3|Everton F.C.|
+4|Fulham F.C.|
+5|Liverpool F.C.|
+6|Manchester City F.C.|
+7|Manchester United F.C.|
+8|Newcastle United F.C.|
+9|AFC Bournemouth|new
+10|Brentford F.C.|new
+11|Brighton & Hove Albion F.C.|new
+12|Coventry City F.C.|new
+13|Crystal Palace F.C.|new
+14|Sunderland A.F.C.|
+15|Hull City A.F.C.|new
+16|Tottenham Hotspur F.C.|
+17|Ipswich Town F.C.|new
+18|Leeds United F.C.|new
+19|Nottingham Forest F.C.|new
+20|Angers SCO|new
+21|AJ Auxerre|new
+22|Le Havre AC|new
+23|Stade Brestois 29|
+24|Le Mans FC|new
+25|Lille OSC|
+26|FC Lorient|
+27|Olympique Lyonnais|
+28|Olympique de Marseille|
+29|RC Lens|new
+30|AS Monaco FC|new
+31|OGC Nice|
+32|Paris Saint-Germain FC|
+33|Stade de Reims|
+34|Stade Rennais FC|
+35|AS Saint-Étienne|
+36|Paris FC|new
+37|Toulouse FC|
+38|ES Troyes AC|
+39|RC Strasbourg Alsace|new
+40|Atalanta BC|
+41|Bologna FC 1909|
+42|Cagliari Calcio|
+43|Como 1907|new
+44|Frosinone Calcio|new
+45|ACF Fiorentina|
+46|Genoa CFC|
+47|Inter Milan|
+48|Juventus FC|
+49|SS Lazio|
+50|AC Milan|
+51|SSC Napoli|
+52|US Lecce|new
+53|Parma Calcio 1913|
+54|AC Monza|new
+55|AS Roma|
+56|US Sassuolo Calcio|new
+57|Venezia FC|new
+58|Torino FC|
+59|Udinese Calcio|
+60|ADO Den Haag|
+61|AFC Ajax|
+62|AZ Alkmaar|
+63|Feyenoord|
+64|FC Groningen|
+65|SC Heerenveen|
+66|SC Cambuur|new
+67|Excelsior Rotterdam|new
+68|NEC Nijmegen|
+69|PSV Eindhoven|
+70|Fortuna Sittard|new
+71|Go Ahead Eagles|new
+72|FC Twente|
+73|FC Utrecht|
+74|Sparta Rotterdam|new
+75|SC Telstar|new
+76|Willem II Tilburg|
+77|PEC Zwolle|
+78|Athletic Bilbao|
+79|Atlético Madrid|
+80|FC Barcelona|
+81|Real Betis|
+82|RC Celta de Vigo|
+83|Deportivo de A Coruña|
+84|RCD Espanyol|
+85|Getafe CF|
+86|Deportivo Alavés|new
+87|Levante UD|
+88|Málaga CF|
+89|Elche CF|new
+90|CA Osasuna|
+91|Rayo Vallecano|
+92|Real Madrid CF|
+93|Real Sociedad|
+94|Sevilla FC|
+95|Valencia CF|
+96|Racing de Santander|new
+97|Villarreal CF|new
+98|R.S.C. Anderlecht|
+99|Club Brugge KV|
+100|GNK Dinamo Zagreb|
+101|SK Slavia Prague|new
+102|F.C. Copenhagen|
+103|Viking FK|new
+104|FC Bayern Munich|
+105|FC Schalke 04|
+106|AEK Athens F.C.|
+107|Olympiacos F.C.|
+108|Borussia Dortmund|new
+109|PAOK FC|
+110|ŠK Slovan Bratislava|new
+111|S.L. Benfica|
+112|S.C. Braga|
+113|FC Porto|
+114|Sporting CP|
+115|LASK|new
+116|FK Bodø/Glimt|new
+117|RB Leipzig|new
+118|VfB Stuttgart|new
+119|Celtic F.C.|
+120|Sabah FK (Azerbaijan)|new
+121|Beşiktaş J.K.|
+122|Fenerbahçe S.K. (football)|
+123|Galatasaray S.K. (football)|
+124|FC Shakhtar Donetsk|
+125|FC Dynamo Kyiv|
