@@ -1,6 +1,6 @@
 # Task: convert ONE club to its real 2026/27 squad for a personal PES 2013 (PSP) roster update
 
-Work from `C:\Users\Rahib\Desktop\PES-2026` (use this as cwd). Your slot number is K. Today is 2026-12-28.
+Work from the repository root (use this as cwd). Your slot number is K. Today is 2026-12-28.
 
 1. If `data/in/K.md` does not exist yet, wait for it with one command: `for i in $(seq 1 22); do [ -f data/in/K.md ] && break; sleep 5; done; cat data/in/K.md` (repeat if needed). It is the current squad from Wikipedia with real height/dob. The user's priorities, in order: **technical stats, height, weight, and correct squads**.
 2. Read `data/ref.md`: the real PES 2013 numbers. Your stats must sit on THAT scale.

@@ -1,5 +1,5 @@
 # Task: one national team, late-2026 squad, for a personal PES 2013 (PSP) roster update
-Work from `C:\Users\Rahib\Desktop\PES-2026`. Your nation number is N.
+Work from the repository root. Your nation number is N.
 1. Read `data/nin/N.md` (latest call-ups from Wikipedia) and `data/ref.md` (the real PES 2013 stat scale and the order of the 26 stats).
 2. Run `node tools/find-nat.mjs N`: it lists the players of this nationality who already exist in the finished club files, as `ref | name | pos | dob | overall`.
 3. Pick exactly 23 players, 3 of them GK: the strongest realistic squad from the latest call-up, plus regulars who only missed it through injury (section "Recent call-ups"). About 7-8 defenders, 7-8 midfielders, 4-6 forwards. For every chosen player who is in the list from step 2 use his ref. NEVER retype such a player's stats (compare names carefully, spelling can differ).
