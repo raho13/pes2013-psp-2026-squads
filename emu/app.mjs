@@ -1,0 +1,6 @@
+import { openCpk } from 'file:///C:/Users/Rahib/Desktop/PES-2026/tools/cpk.mjs'
+import { inflateSync } from 'node:zlib'
+const load = (iso) => { const c = openCpk(iso, 129328), f = c.files.find((x) => x.id === 46), raw = Buffer.from(c.raw(f)); const o = 0x20 + raw.readUInt32LE(0x28); return inflateSync(raw.subarray(o + 32, o + 32 + raw.readUInt32LE(o + 4))) }
+const A = load('original/pes2013.iso'), B = load(process.argv[2] || 'build/_tT.iso'), n = A.length / 124
+const rng = (set) => { const a = [...set].sort((x, y) => x - y); return a.length > 12 ? `${a.length}v ${a[0].toString(16)}..${a.at(-1).toString(16)}` : a.map((x) => x.toString(16)).join(',') }
+for (let o = 80; o < 124; o++) { const sp = new Set(), ge = new Set(), nw = new Set(); for (let i = 1; i < n; i++) { const r = A.subarray(i * 124, i * 124 + 124); (r[99] & 0x40 ? sp : ge).add(r[o]); const b = B.subarray(i * 124, i * 124 + 124); if (!(b[99] & 0x40)) nw.add(b[o]) } const bad = [...nw].filter((v) => !ge.has(v)); console.log(String(o).padStart(3), 'xüsusi:', rng(sp).padEnd(22), 'adi:', rng(ge).padEnd(22), 'yenidə adi-də olmayan:', bad.length ? rng(new Set(bad)) + ' (' + Array.from({ length: n - 1 }, (_, i) => i + 1).filter((i) => !(B[i * 124 + 99] & 0x40) && bad.includes(B[i * 124 + o])).length + ' oyunçu)' : '-') }

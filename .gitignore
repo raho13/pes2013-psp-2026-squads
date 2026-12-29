@@ -1,5 +1,6 @@
 # Built ISO images
-build/
+build/*
+!build/TEXTURES/
 *.iso
 *.cso
 
@@ -17,3 +18,13 @@ data/squads-partial.json
 
 # Local working notes
 DAVAM.md
+
+# PPSSPP, its memory stick and dumped game data; only our own scripts are tracked
+emu/*
+!emu/*.mjs
+!emu/*.sh
+!emu/*.ps1
+!emu/cat/
+emu/cat/*
+!emu/cat/*.mjs
+!emu/cat/*.sh
