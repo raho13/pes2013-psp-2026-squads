@@ -1,0 +1,22 @@
+{
+  "club": "Inter",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "inter.it + nike.com launch pages (shirt colours); shorts/socks from footyheadlines",
+  "home": {
+    "pattern": "vstripes", "c1": "#0b0b0d", "c2": "#1f5fc8", "stripes": 3,
+    "sleeves": "#0b0b0d", "cuffs": "#1f5fc8", "collar": "#0b0b0d",
+    "shorts": "#0b0b0d", "shortsTrim": "#f2b90f",
+    "socks": "#0b0b0d", "socksTrim": "#1f5fc8",
+    "number": "#f2b90f",
+    "notes": "Black and Lyon Blue stripes (1998 tribute) with University Gold logos."
+  },
+  "away": {
+    "pattern": "pinstripes", "c1": "#ffffff", "c2": "#1b2550", "stripes": 9,
+    "sleeves": "#ffffff", "cuffs": "#1b2550", "collar": "#1b2550",
+    "shorts": "#ffffff", "shortsTrim": "#1b2550",
+    "socks": "#ffffff", "socksTrim": "#1b2550",
+    "number": "#1b2550",
+    "notes": "White baseball-style shirt with Blue Void pinstripes; shorts exist in white or blue."
+  }
+}

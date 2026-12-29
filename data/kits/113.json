@@ -1,0 +1,36 @@
+{
+  "club": "FC Porto",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "New Balance press releases for 2026/27 home (1980s tribute) and away (port-wine ruby) kits; stripe count and trim estimated",
+  "home": {
+    "pattern": "vstripes",
+    "c1": "#ffffff",
+    "c2": "#00428c",
+    "stripes": 3,
+    "sleeves": "#ffffff",
+    "cuffs": "#00428c",
+    "collar": "#00428c",
+    "shorts": "#00428c",
+    "shortsTrim": "#ffffff",
+    "socks": "#00428c",
+    "socksTrim": "#ffffff",
+    "number": "#00428c",
+    "notes": "1980s-inspired blue and white vertical stripes with blue shorts and blue socks."
+  },
+  "away": {
+    "pattern": "plain",
+    "c1": "#7b1e3a",
+    "c2": "#7b1e3a",
+    "stripes": 0,
+    "sleeves": "#7b1e3a",
+    "cuffs": "#c9a45c",
+    "collar": "#7b1e3a",
+    "shorts": "#7b1e3a",
+    "shortsTrim": "#c9a45c",
+    "socks": "#7b1e3a",
+    "socksTrim": "#c9a45c",
+    "number": "#c9a45c",
+    "notes": "Port-wine inspired ruby/burgundy shirt; gold trim colour is an estimate."
+  }
+}

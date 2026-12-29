@@ -1,0 +1,36 @@
+{
+  "club": "Ajax",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "ajax.nl 2026/27 home and away kit announcements (adidas); shorts/socks from club tradition",
+  "home": {
+    "pattern": "centre_stripe",
+    "c1": "#ffffff",
+    "c2": "#d2122e",
+    "stripes": 0,
+    "sleeves": "#ffffff",
+    "cuffs": "#ffffff",
+    "collar": "#ffffff",
+    "shorts": "#ffffff",
+    "shortsTrim": "#d2122e",
+    "socks": "#ffffff",
+    "socksTrim": "#d2122e",
+    "number": "#000000",
+    "notes": "Classic white shirt with wide red centre band, white crew neck and red adidas shoulder stripes."
+  },
+  "away": {
+    "pattern": "plain",
+    "c1": "#111111",
+    "c2": "#111111",
+    "stripes": 0,
+    "sleeves": "#111111",
+    "cuffs": "#f26522",
+    "collar": "#111111",
+    "shorts": "#111111",
+    "shortsTrim": "#f26522",
+    "socks": "#111111",
+    "socksTrim": "#f26522",
+    "number": "#f26522",
+    "notes": "Black shirt with orange accents and adidas Trefoil logo, inspired by Ajax Originals."
+  }
+}

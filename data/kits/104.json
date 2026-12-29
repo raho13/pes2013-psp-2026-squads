@@ -1,0 +1,22 @@
+{
+  "club": "Bayern Munich",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "fcbayern.com + bundesliga.com; home pinstripe/gold trim from footyheadlines leak",
+  "home": {
+    "pattern": "pinstripes", "c1": "#dc052d", "c2": "#b00424", "stripes": 10,
+    "sleeves": "#dc052d", "cuffs": "#c9a34e", "collar": "#c9a34e",
+    "shorts": "#dc052d", "shortsTrim": "#ffffff",
+    "socks": "#ffffff", "socksTrim": "#dc052d",
+    "number": "#ffffff",
+    "notes": "Red shirt with tonal pinstripes and gold collar/cuff detail, red shorts, white socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#ffffff", "c2": "#ffffff", "stripes": 0,
+    "sleeves": "#ffffff", "cuffs": "#14213d", "collar": "#14213d",
+    "shorts": "#14213d", "shortsTrim": "#dc052d",
+    "socks": "#ffffff", "socksTrim": "#14213d",
+    "number": "#14213d",
+    "notes": "Retro white shirt with navy collar and navy-red-navy stripes, navy shorts, white socks."
+  }
+}

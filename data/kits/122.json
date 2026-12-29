@@ -1,0 +1,36 @@
+{
+  "club": "Fenerbahce",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "Football Shirt Culture / Footy Headlines: adidas 2026/27 home and away (120th anniversary); shorts/socks estimated",
+  "home": {
+    "pattern": "vstripes",
+    "c1": "#ffed00",
+    "c2": "#0a1f5c",
+    "stripes": 4,
+    "sleeves": "#0a1f5c",
+    "cuffs": "#ffed00",
+    "collar": "#0a1f5c",
+    "shorts": "#ffffff",
+    "shortsTrim": "#0a1f5c",
+    "socks": "#0a1f5c",
+    "socksTrim": "#ffed00",
+    "number": "#ffffff",
+    "notes": "Traditional yellow and navy vertical stripes with 120th anniversary crest."
+  },
+  "away": {
+    "pattern": "vstripes",
+    "c1": "#f4f0e1",
+    "c2": "#f2dc7a",
+    "stripes": 4,
+    "sleeves": "#f4f0e1",
+    "cuffs": "#0a1f5c",
+    "collar": "#0a1f5c",
+    "shorts": "#f4f0e1",
+    "shortsTrim": "#0a1f5c",
+    "socks": "#f4f0e1",
+    "socksTrim": "#f2dc7a",
+    "number": "#0a1f5c",
+    "notes": "Retro 1907-inspired off-white and pastel yellow stripes; navy trim is an estimate."
+  }
+}

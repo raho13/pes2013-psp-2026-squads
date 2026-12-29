@@ -1,0 +1,22 @@
+{
+  "club": "Manchester City",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: mancity.com, Bleacher Report, footyheadlines (official Puma launches); hex values approximated",
+  "home": {
+    "pattern": "plain", "c1": "#6cabdd", "c2": "#6cabdd", "stripes": 0,
+    "sleeves": "#5a9bd2", "cuffs": "#ffffff", "collar": "#ffffff",
+    "shorts": "#6cabdd", "shortsTrim": "#ffffff",
+    "socks": "#6cabdd", "socksTrim": "#ffffff",
+    "number": "#ffffff",
+    "notes": "Sky blue gradient, darker at the shoulders and lighter below, white collar and cuffs, sky shorts and socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#111111", "c2": "#111111", "stripes": 0,
+    "sleeves": "#111111", "cuffs": "#f5d000", "collar": "#f5d000",
+    "shorts": "#111111", "shortsTrim": "#f5d000",
+    "socks": "#f5d000", "socksTrim": "#111111",
+    "number": "#f5d000",
+    "notes": "Black with yellow trim and worker-bee swarm graphic, black shorts, yellow socks."
+  }
+}

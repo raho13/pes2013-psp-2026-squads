@@ -1,0 +1,22 @@
+{
+  "club": "RB Leipzig",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "bulinews + footballshirtculture + footballkitarchive (Puma); away is from conflicting leaks, unconfirmed",
+  "home": {
+    "pattern": "pinstripes", "c1": "#ffffff", "c2": "#dd0741", "stripes": 9,
+    "sleeves": "#ffffff", "cuffs": "#dd0741", "collar": "#dd0741",
+    "shorts": "#dd0741", "shortsTrim": "#ffffff",
+    "socks": "#dd0741", "socksTrim": "#ffffff",
+    "number": "#dd0741",
+    "notes": "White shirt with fading red dotted pinstripes, red shorts and socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#dd0741", "c2": "#dd0741", "stripes": 0,
+    "sleeves": "#dd0741", "cuffs": "#ffd200", "collar": "#0c2043",
+    "shorts": "#dd0741", "shortsTrim": "#ffd200",
+    "socks": "#dd0741", "socksTrim": "#ffd200",
+    "number": "#ffd200",
+    "notes": "Red shirt with yellow logos and trim plus navy accents (sources disagree, treat as a guess)."
+  }
+}

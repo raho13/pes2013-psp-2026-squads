@@ -1,0 +1,22 @@
+{
+  "club": "PSG",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "psg.fr + espn + goal.com (Nike); away shorts/socks colours assumed",
+  "home": {
+    "pattern": "centre_stripe", "c1": "#1c4fa1", "c2": "#e30613", "stripes": 0,
+    "sleeves": "#1c4fa1", "cuffs": "#ffffff", "collar": "#1c4fa1",
+    "shorts": "#1c4fa1", "shortsTrim": "#ffffff",
+    "socks": "#1c4fa1", "socksTrim": "#e30613",
+    "number": "#ffffff",
+    "notes": "Royal blue shirt with a wide white-edged red Hechter stripe holding centred logos, blue shorts and socks."
+  },
+  "away": {
+    "pattern": "centre_stripe", "c1": "#ffffff", "c2": "#e30613", "stripes": 0,
+    "sleeves": "#ffffff", "cuffs": "#14213d", "collar": "#ffffff",
+    "shorts": "#ffffff", "shortsTrim": "#14213d",
+    "socks": "#ffffff", "socksTrim": "#e30613",
+    "number": "#14213d",
+    "notes": "White shirt with a central pinstriped stripe that is red in the middle fading to navy."
+  }
+}

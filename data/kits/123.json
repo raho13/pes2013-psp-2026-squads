@@ -1,0 +1,36 @@
+{
+  "club": "Galatasaray",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "Fanatik / Footy Headlines: Puma 2026/27 home and away kits launched July 2026; shorts/socks estimated",
+  "home": {
+    "pattern": "halves",
+    "c1": "#a3122b",
+    "c2": "#f9a01b",
+    "stripes": 0,
+    "sleeves": "#a3122b",
+    "cuffs": "#f9a01b",
+    "collar": "#a3122b",
+    "shorts": "#a3122b",
+    "shortsTrim": "#f9a01b",
+    "socks": "#a3122b",
+    "socksTrim": "#f9a01b",
+    "number": "#ffffff",
+    "notes": "Traditional split red and yellow halves in warmer, deeper tones with 'Welcome to Hell' collar detail."
+  },
+  "away": {
+    "pattern": "plain",
+    "c1": "#ffffff",
+    "c2": "#ffffff",
+    "stripes": 0,
+    "sleeves": "#ffffff",
+    "cuffs": "#f9a01b",
+    "collar": "#7a1028",
+    "shorts": "#ffffff",
+    "shortsTrim": "#7a1028",
+    "socks": "#ffffff",
+    "socksTrim": "#f9a01b",
+    "number": "#7a1028",
+    "notes": "Predominantly white shirt with Summer Sunset orange and Dark Cherry accents."
+  }
+}

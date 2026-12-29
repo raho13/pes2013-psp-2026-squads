@@ -1,0 +1,22 @@
+{
+  "club": "Barcelona",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: fcbarcelona.com, ESPN, unisportstore, footyheadlines (official Nike launches); hex values approximated",
+  "home": {
+    "pattern": "vstripes", "c1": "#004d98", "c2": "#a50044", "stripes": 4,
+    "sleeves": "#004d98", "cuffs": "#0e1a33", "collar": "#0e1a33",
+    "shorts": "#0e1a33", "shortsTrim": "#a50044",
+    "socks": "#0e1a33", "socksTrim": "#a50044",
+    "number": "#c9a84c",
+    "notes": "Blaugrana stripes in three blues and three reds (Camp Nou facade), blackened-blue collar/cuffs, shorts and socks, gold logos."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#4b2a85", "c2": "#4b2a85", "stripes": 0,
+    "sleeves": "#1a1326", "cuffs": "#c9a84c", "collar": "#1a1326",
+    "shorts": "#4b2a85", "shortsTrim": "#c9a84c",
+    "socks": "#4b2a85", "socksTrim": "#c9a84c",
+    "number": "#c9a84c",
+    "notes": "Kobe collab: purple-to-black gradient with metallic gold details, purple shorts and socks."
+  }
+}

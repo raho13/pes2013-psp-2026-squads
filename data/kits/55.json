@@ -1,0 +1,22 @@
+{
+  "club": "Roma",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "asroma.com + store.asroma.com + footyheadlines (adidas)",
+  "home": {
+    "pattern": "plain", "c1": "#8e1f2f", "c2": "#8e1f2f", "stripes": 0,
+    "sleeves": "#8e1f2f", "cuffs": "#f0bc42", "collar": "#f0bc42",
+    "shorts": "#8e1f2f", "shortsTrim": "#f0bc42",
+    "socks": "#8e1f2f", "socksTrim": "#f0bc42",
+    "number": "#f0bc42",
+    "notes": "Traditional Roma red with yellow V-neck, shoulder stripes and detailing."
+  },
+  "away": {
+    "pattern": "hoops", "c1": "#ece5d3", "c2": "#8e1f2f", "stripes": 1,
+    "sleeves": "#ece5d3", "cuffs": "#8e1f2f", "collar": "#8e1f2f",
+    "shorts": "#ece5d3", "shortsTrim": "#8e1f2f",
+    "socks": "#ece5d3", "socksTrim": "#f0bc42",
+    "number": "#8e1f2f",
+    "notes": "Off-white shirt with a single red and yellow chest band, off-white shorts and socks."
+  }
+}

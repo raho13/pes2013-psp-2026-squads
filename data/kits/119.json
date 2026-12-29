@@ -1,0 +1,36 @@
+{
+  "club": "Celtic",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "FourFourTwo / Footy Headlines / JD Sports 2026/27 adidas home and away kit articles",
+  "home": {
+    "pattern": "hoops",
+    "c1": "#ffffff",
+    "c2": "#018749",
+    "stripes": 5,
+    "sleeves": "#ffffff",
+    "cuffs": "#018749",
+    "collar": "#ffffff",
+    "shorts": "#ffffff",
+    "shortsTrim": "#018749",
+    "socks": "#ffffff",
+    "socksTrim": "#018749",
+    "number": "#000000",
+    "notes": "Green and white hoops, Lisbon Lions 60th anniversary collar badge, white shorts and socks."
+  },
+  "away": {
+    "pattern": "vstripes",
+    "c1": "#8fa89a",
+    "c2": "#000000",
+    "stripes": 4,
+    "sleeves": "#000000",
+    "cuffs": "#8fa89a",
+    "collar": "#000000",
+    "shorts": "#000000",
+    "shortsTrim": "#8fa89a",
+    "socks": "#000000",
+    "socksTrim": "#8fa89a",
+    "number": "#ffffff",
+    "notes": "Pale steel green and black vertical stripes with white logos, black shorts and socks."
+  }
+}

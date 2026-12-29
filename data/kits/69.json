@@ -1,0 +1,36 @@
+{
+  "club": "PSV Eindhoven",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "Puma/Pro:Direct listings (home: For All Time Red-Puma White stripes), Football Shirt Culture (away); home shorts/socks from club tradition",
+  "home": {
+    "pattern": "vstripes",
+    "c1": "#e30613",
+    "c2": "#ffffff",
+    "stripes": 4,
+    "sleeves": "#e30613",
+    "cuffs": "#ffffff",
+    "collar": "#e30613",
+    "shorts": "#000000",
+    "shortsTrim": "#ffffff",
+    "socks": "#ffffff",
+    "socksTrim": "#e30613",
+    "number": "#000000",
+    "notes": "Red and white vertical stripes with crew neck; black shorts and white socks assumed from tradition."
+  },
+  "away": {
+    "pattern": "plain",
+    "c1": "#ffffff",
+    "c2": "#ffffff",
+    "stripes": 0,
+    "sleeves": "#ffffff",
+    "cuffs": "#f58220",
+    "collar": "#ffffff",
+    "shorts": "#ffffff",
+    "shortsTrim": "#e85a9b",
+    "socks": "#ffffff",
+    "socksTrim": "#f58220",
+    "number": "#5b2d82",
+    "notes": "White shirt with orange/pink/purple sunrise accents, white shorts, white socks with wide orange hoops."
+  }
+}

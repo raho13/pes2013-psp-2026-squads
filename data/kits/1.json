@@ -1,0 +1,22 @@
+{
+  "club": "Aston Villa",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: footballshirtculture, footyheadlines, readastonvilla (official adidas launches); hex values approximated",
+  "home": {
+    "pattern": "plain", "c1": "#670e36", "c2": "#670e36", "stripes": 0,
+    "sleeves": "#670e36", "cuffs": "#95bfe5", "collar": "#95bfe5",
+    "shorts": "#95bfe5", "shortsTrim": "#670e36",
+    "socks": "#95bfe5", "socksTrim": "#670e36",
+    "number": "#95bfe5",
+    "notes": "1960s-inspired all-claret shirt (no blue sleeves) with sky blue collar and trim, sky blue shorts and socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#111111", "c2": "#111111", "stripes": 0,
+    "sleeves": "#111111", "cuffs": "#c8a45c", "collar": "#111111",
+    "shorts": "#111111", "shortsTrim": "#c8a45c",
+    "socks": "#111111", "socksTrim": "#c8a45c",
+    "number": "#c8a45c",
+    "notes": "Black with gold logos and tonal gas-lamp motif, black shorts and socks."
+  }
+}

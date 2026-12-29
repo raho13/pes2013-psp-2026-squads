@@ -1,0 +1,22 @@
+{
+  "club": "Marseille",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "om.fr + soccerbible + footyheadlines (Puma); shorts/socks colours assumed",
+  "home": {
+    "pattern": "plain", "c1": "#ffffff", "c2": "#ffffff", "stripes": 0,
+    "sleeves": "#ffffff", "cuffs": "#2faee0", "collar": "#2faee0",
+    "shorts": "#ffffff", "shortsTrim": "#2faee0",
+    "socks": "#ffffff", "socksTrim": "#c5a45f",
+    "number": "#2faee0",
+    "notes": "White shirt with Marseille Blue and Marseille Gold details on collar and sleeves."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#0c4a86", "c2": "#0c4a86", "stripes": 0,
+    "sleeves": "#0c4a86", "cuffs": "#2faee0", "collar": "#0c4a86",
+    "shorts": "#0c4a86", "shortsTrim": "#2faee0",
+    "socks": "#0c4a86", "socksTrim": "#2faee0",
+    "number": "#ffffff",
+    "notes": "Ocean blue shirt with an all-over nautical chart graphic inspired by the Mediterranean."
+  }
+}

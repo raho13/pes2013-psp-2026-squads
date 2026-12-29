@@ -1,0 +1,22 @@
+{
+  "club": "Napoli",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "sscnapoli.it + nss-sports + footyheadlines (EA7); shorts/socks colours assumed",
+  "home": {
+    "pattern": "plain", "c1": "#12a0d7", "c2": "#12a0d7", "stripes": 0,
+    "sleeves": "#12a0d7", "cuffs": "#ffffff", "collar": "#12a0d7",
+    "shorts": "#ffffff", "shortsTrim": "#12a0d7",
+    "socks": "#12a0d7", "socksTrim": "#ffffff",
+    "number": "#ffffff",
+    "notes": "Centenary sky blue shirt with classic polo collar and white logos."
+  },
+  "away": {
+    "pattern": "pinstripes", "c1": "#ffffff", "c2": "#12a0d7", "stripes": 9,
+    "sleeves": "#ffffff", "cuffs": "#12a0d7", "collar": "#12a0d7",
+    "shorts": "#ffffff", "shortsTrim": "#12a0d7",
+    "socks": "#ffffff", "socksTrim": "#12a0d7",
+    "number": "#12a0d7",
+    "notes": "White 'Napoles' shirt with Napoli-blue vertical pinstripes, a tribute to Argentina."
+  }
+}

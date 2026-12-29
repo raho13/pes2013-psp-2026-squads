@@ -1,0 +1,22 @@
+{
+  "club": "Atletico Madrid",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: atleticodemadrid.com, nike.com, footyheadlines (official Nike launches); sleeve/number colours assumed; hex values approximated",
+  "home": {
+    "pattern": "vstripes", "c1": "#ffffff", "c2": "#cb3524", "stripes": 4,
+    "sleeves": "#cb3524", "cuffs": "#1c2c5b", "collar": "#1c2c5b",
+    "shorts": "#1c2c5b", "shortsTrim": "#cb3524",
+    "socks": "#1c2c5b", "socksTrim": "#cb3524",
+    "number": "#1c2c5b",
+    "notes": "Red and white stripes with dark blue accents (Neptune Fountain theme), dark blue shorts and socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#111111", "c2": "#111111", "stripes": 0,
+    "sleeves": "#111111", "cuffs": "#ceff00", "collar": "#111111",
+    "shorts": "#111111", "shortsTrim": "#ceff00",
+    "socks": "#111111", "socksTrim": "#ceff00",
+    "number": "#ceff00",
+    "notes": "Black with neon Volt green details, black shorts and socks."
+  }
+}

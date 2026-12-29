@@ -1,0 +1,36 @@
+{
+  "club": "Sporting CP",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "Footy Headlines / Football Kit Archive 2026/27 Nike home and away release articles",
+  "home": {
+    "pattern": "hoops",
+    "c1": "#008057",
+    "c2": "#ffffff",
+    "stripes": 5,
+    "sleeves": "#008057",
+    "cuffs": "#008057",
+    "collar": "#008057",
+    "shorts": "#000000",
+    "shortsTrim": "#008057",
+    "socks": "#008057",
+    "socksTrim": "#ffffff",
+    "number": "#000000",
+    "notes": "Green and white hoops with retro crest, black shorts and green-white hooped socks."
+  },
+  "away": {
+    "pattern": "plain",
+    "c1": "#c9a227",
+    "c2": "#000000",
+    "stripes": 0,
+    "sleeves": "#c9a227",
+    "cuffs": "#000000",
+    "collar": "#000000",
+    "shorts": "#000000",
+    "shortsTrim": "#c9a227",
+    "socks": "#c9a227",
+    "socksTrim": "#000000",
+    "number": "#000000",
+    "notes": "Gold shirt with black Nike Total 90 inspired detailing; shorts and socks colours estimated."
+  }
+}

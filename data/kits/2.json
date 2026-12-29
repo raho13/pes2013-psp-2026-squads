@@ -1,0 +1,22 @@
+{
+  "club": "Chelsea",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: chelseafc.com, ESPN, Goal, FourFourTwo; home shorts colour assumed blue; hex values approximated",
+  "home": {
+    "pattern": "plain", "c1": "#034694", "c2": "#034694", "stripes": 0,
+    "sleeves": "#034694", "cuffs": "#d4a437", "collar": "#d4a437",
+    "shorts": "#034694", "shortsTrim": "#d4a437",
+    "socks": "#ffffff", "socksTrim": "#034694",
+    "number": "#ffffff",
+    "notes": "Royal blue with tonal two-tone crest pattern and Midwest Gold lion/trim, white socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#111111", "c2": "#111111", "stripes": 0,
+    "sleeves": "#111111", "cuffs": "#d4a437", "collar": "#d4a437",
+    "shorts": "#111111", "shortsTrim": "#d4a437",
+    "socks": "#d4a437", "socksTrim": "#111111",
+    "number": "#d4a437",
+    "notes": "Black with gold laurel-wreath collar and cuffs, black shorts, gold socks."
+  }
+}

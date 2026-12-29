@@ -1,0 +1,22 @@
+{
+  "club": "Real Madrid",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: realmadrid.com, ESPN, SI, FourFourTwo, footyheadlines (official adidas launches); number colour assumed; hex values approximated",
+  "home": {
+    "pattern": "plain", "c1": "#ffffff", "c2": "#ffffff", "stripes": 0,
+    "sleeves": "#ffffff", "cuffs": "#0f3d2e", "collar": "#0f3d2e",
+    "shorts": "#ffffff", "shortsTrim": "#0f3d2e",
+    "socks": "#ffffff", "socksTrim": "#0f3d2e",
+    "number": "#0f3d2e",
+    "notes": "White with dark green collar and sleeve cuffs plus small pink accents, white shorts and socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#12372a", "c2": "#12372a", "stripes": 0,
+    "sleeves": "#12372a", "cuffs": "#f2ead8", "collar": "#f2ead8",
+    "shorts": "#12372a", "shortsTrim": "#f2ead8",
+    "socks": "#12372a", "socksTrim": "#f2ead8",
+    "number": "#f2ead8",
+    "notes": "Dark green with off-white/ivory logos and collar trim, dark green shorts and socks."
+  }
+}

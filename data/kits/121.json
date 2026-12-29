@@ -1,0 +1,36 @@
+{
+  "club": "Besiktas",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "Fanatik / Footy Headlines: Nike 2026/27 home and away kits; shorts/socks and stripe count estimated",
+  "home": {
+    "pattern": "plain",
+    "c1": "#ffffff",
+    "c2": "#ffffff",
+    "stripes": 0,
+    "sleeves": "#ffffff",
+    "cuffs": "#000000",
+    "collar": "#000000",
+    "shorts": "#ffffff",
+    "shortsTrim": "#000000",
+    "socks": "#ffffff",
+    "socksTrim": "#000000",
+    "number": "#000000",
+    "notes": "Predominantly white Nike shirt with black trim."
+  },
+  "away": {
+    "pattern": "vstripes",
+    "c1": "#000000",
+    "c2": "#ffffff",
+    "stripes": 4,
+    "sleeves": "#000000",
+    "cuffs": "#ffffff",
+    "collar": "#000000",
+    "shorts": "#000000",
+    "shortsTrim": "#ffffff",
+    "socks": "#000000",
+    "socksTrim": "#ffffff",
+    "number": "#ffffff",
+    "notes": "Black and white striped Nike shirt based on an early-2010s template."
+  }
+}

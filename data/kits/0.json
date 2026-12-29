@@ -1,0 +1,22 @@
+{
+  "club": "Arsenal",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: SI, ESPN, Goal, JD Sports (official adidas launch reports); hex values approximated",
+  "home": {
+    "pattern": "plain", "c1": "#ef0107", "c2": "#ef0107", "stripes": 0,
+    "sleeves": "#ffffff", "cuffs": "#ef0107", "collar": "#ffffff",
+    "shorts": "#ffffff", "shortsTrim": "#ef0107",
+    "socks": "#ef0107", "socksTrim": "#ffffff",
+    "number": "#ffffff",
+    "notes": "Classic red body with white sleeves, white shorts, red socks (20 years at Emirates)."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#1b2a4a", "c2": "#1b2a4a", "stripes": 0,
+    "sleeves": "#1b2a4a", "cuffs": "#f6d000", "collar": "#1b2a4a",
+    "shorts": "#1b2a4a", "shortsTrim": "#f6d000",
+    "socks": "#1b2a4a", "socksTrim": "#f6d000",
+    "number": "#f6d000",
+    "notes": "Navy 'bruised banana' revival with all-over yellow zigzag print, navy shorts and socks."
+  }
+}

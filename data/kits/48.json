@@ -1,0 +1,22 @@
+{
+  "club": "Juventus",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "juventus.com launch articles + goal.com; away shorts/socks from pre-release leaks",
+  "home": {
+    "pattern": "vstripes", "c1": "#ffffff", "c2": "#0a0a0a", "stripes": 3,
+    "sleeves": "#ffffff", "cuffs": "#0a0a0a", "collar": "#0a0a0a",
+    "shorts": "#ffffff", "shortsTrim": "#0a0a0a",
+    "socks": "#ffffff", "socksTrim": "#0a0a0a",
+    "number": "#c8a24a",
+    "notes": "Classic black and white stripes with polo collar and gold crest/logo detailing."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#f3b3c6", "c2": "#f3b3c6", "stripes": 0,
+    "sleeves": "#f3b3c6", "cuffs": "#0a0a0a", "collar": "#0a0a0a",
+    "shorts": "#0a0a0a", "shortsTrim": "#f3b3c6",
+    "socks": "#0a0a0a", "socksTrim": "#f3b3c6",
+    "number": "#0a0a0a",
+    "notes": "Pink shirt with subtle zebra texture, black collar, cuffs and shoulder stripes."
+  }
+}

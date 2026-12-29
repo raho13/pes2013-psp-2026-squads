@@ -1,0 +1,22 @@
+{
+  "club": "Lyon",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "footballshirtculture + soccerbible + footyheadlines (adidas); home shirt base colour not stated in snippets, traditional white assumed",
+  "home": {
+    "pattern": "plain", "c1": "#ffffff", "c2": "#ffffff", "stripes": 0,
+    "sleeves": "#ffffff", "cuffs": "#14387f", "collar": "#14387f",
+    "shorts": "#14387f", "shortsTrim": "#da291c",
+    "socks": "#ffffff", "socksTrim": "#14387f",
+    "number": "#14387f",
+    "notes": "White shirt inspired by 1996-97 with red and blue trim, blue shorts with red stripes, white socks."
+  },
+  "away": {
+    "pattern": "vstripes", "c1": "#d0122d", "c2": "#b90f27", "stripes": 5,
+    "sleeves": "#d0122d", "cuffs": "#7a1022", "collar": "#7a1022",
+    "shorts": "#d0122d", "shortsTrim": "#7a1022",
+    "socks": "#d0122d", "socksTrim": "#7a1022",
+    "number": "#ffffff",
+    "notes": "Red silk-inspired shirt with subtle tonal vertical stripes and maroon collar and shoulder stripes."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "club": "AC Milan",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "acmilan.com launch articles + espn/legaseriea; away trim colours assumed",
+  "home": {
+    "pattern": "vstripes", "c1": "#d5162b", "c2": "#0a0a0a", "stripes": 3,
+    "sleeves": "#0a0a0a", "cuffs": "#d5162b", "collar": "#0a0a0a",
+    "shorts": "#ffffff", "shortsTrim": "#d5162b",
+    "socks": "#0a0a0a", "socksTrim": "#d5162b",
+    "number": "#ffffff",
+    "notes": "Bold thick red and black stripes with white shorts and black socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#ffffff", "c2": "#ffffff", "stripes": 0,
+    "sleeves": "#ffffff", "cuffs": "#d5162b", "collar": "#0a0a0a",
+    "shorts": "#ffffff", "shortsTrim": "#d5162b",
+    "socks": "#ffffff", "socksTrim": "#0a0a0a",
+    "number": "#0a0a0a",
+    "notes": "All-white shirt inspired by the 2005 and 2007 Champions League finals, red and black trim."
+  }
+}

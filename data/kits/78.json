@@ -1,0 +1,22 @@
+{
+  "club": "Athletic Club",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: athletic-club.eus, footballshirtculture, footyheadlines (official Castore launches); sleeve/trim details assumed; hex values approximated",
+  "home": {
+    "pattern": "vstripes", "c1": "#ffffff", "c2": "#ee2523", "stripes": 7,
+    "sleeves": "#ee2523", "cuffs": "#ffffff", "collar": "#ee2523",
+    "shorts": "#111111", "shortsTrim": "#ffffff",
+    "socks": "#111111", "socksTrim": "#ee2523",
+    "number": "#111111",
+    "notes": "Red and white stripes with seven red stripes on the front, black shorts and socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#111111", "c2": "#111111", "stripes": 0,
+    "sleeves": "#111111", "cuffs": "#ee2523", "collar": "#111111",
+    "shorts": "#ee2523", "shortsTrim": "#111111",
+    "socks": "#ee2523", "socksTrim": "#111111",
+    "number": "#ffffff",
+    "notes": "Black shirt paired with red shorts and red socks."
+  }
+}

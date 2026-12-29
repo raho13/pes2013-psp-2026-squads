@@ -1,0 +1,22 @@
+{
+  "club": "Tottenham",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: tottenhamhotspur.com, Sports Direct, footyheadlines (official Nike launches); away socks colour disputed, navy assumed; hex values approximated",
+  "home": {
+    "pattern": "plain", "c1": "#ffffff", "c2": "#ffffff", "stripes": 0,
+    "sleeves": "#ffffff", "cuffs": "#132257", "collar": "#ffffff",
+    "shorts": "#132257", "shortsTrim": "#ffffff",
+    "socks": "#ffffff", "socksTrim": "#132257",
+    "number": "#132257",
+    "notes": "Lilywhite with tonal diagonal striping (1980s homage), navy cuffs and side panels, navy shorts, white socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#0b1a33", "c2": "#0b1a33", "stripes": 0,
+    "sleeves": "#0b1a33", "cuffs": "#0b1a33", "collar": "#0b1a33",
+    "shorts": "#0b1a33", "shortsTrim": "#ffffff",
+    "socks": "#0b1a33", "socksTrim": "#ffffff",
+    "number": "#ffffff",
+    "notes": "Dark obsidian navy with bold multicoloured abstract pattern across the front, navy shorts and socks."
+  }
+}

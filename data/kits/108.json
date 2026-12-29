@@ -1,0 +1,22 @@
+{
+  "club": "Borussia Dortmund",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "bvb.de + bundesliga.com + footballfashion (Puma); shorts/socks colours assumed",
+  "home": {
+    "pattern": "plain", "c1": "#fde100", "c2": "#fde100", "stripes": 0,
+    "sleeves": "#fde100", "cuffs": "#0a0a0a", "collar": "#0a0a0a",
+    "shorts": "#0a0a0a", "shortsTrim": "#fde100",
+    "socks": "#fde100", "socksTrim": "#0a0a0a",
+    "number": "#0a0a0a",
+    "notes": "Yellow shirt with a black industrial-heritage graphic pattern and black trim."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#1a1a1d", "c2": "#1a1a1d", "stripes": 0,
+    "sleeves": "#1a1a1d", "cuffs": "#fde100", "collar": "#1a1a1d",
+    "shorts": "#1a1a1d", "shortsTrim": "#fde100",
+    "socks": "#1a1a1d", "socksTrim": "#fde100",
+    "number": "#fde100",
+    "notes": "Black/anthracite shirt with subtle zigzag pattern and bright yellow crest and logos."
+  }
+}

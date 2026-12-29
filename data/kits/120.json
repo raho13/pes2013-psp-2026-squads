@@ -1,0 +1,36 @@
+{
+  "club": "Sabah FK",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "Footy Headlines: Sabah FC 26/27 kits carried over (black Nike home, white Nike away); trim colours estimated",
+  "home": {
+    "pattern": "plain",
+    "c1": "#111111",
+    "c2": "#111111",
+    "stripes": 0,
+    "sleeves": "#111111",
+    "cuffs": "#111111",
+    "collar": "#111111",
+    "shorts": "#111111",
+    "shortsTrim": "#ffffff",
+    "socks": "#111111",
+    "socksTrim": "#ffffff",
+    "number": "#ffffff",
+    "notes": "Plain black Nike shirt carried over since 2023/24, with white logos."
+  },
+  "away": {
+    "pattern": "plain",
+    "c1": "#ffffff",
+    "c2": "#ffffff",
+    "stripes": 0,
+    "sleeves": "#ffffff",
+    "cuffs": "#ffffff",
+    "collar": "#ffffff",
+    "shorts": "#ffffff",
+    "shortsTrim": "#111111",
+    "socks": "#ffffff",
+    "socksTrim": "#111111",
+    "number": "#111111",
+    "notes": "Plain white Nike Vapor 4 template shirt, in its third season, with black logos."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "club": "Manchester United",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: ESPN, SI, Fox Sports, supersport (official adidas launches); hex values approximated",
+  "home": {
+    "pattern": "plain", "c1": "#da291c", "c2": "#da291c", "stripes": 0,
+    "sleeves": "#da291c", "cuffs": "#ffffff", "collar": "#ffffff",
+    "shorts": "#ffffff", "shortsTrim": "#da291c",
+    "socks": "#111111", "socksTrim": "#da291c",
+    "number": "#ffffff",
+    "notes": "1970s-inspired red with white polo collar and black accents, white shorts, black socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#1d4fc4", "c2": "#1d4fc4", "stripes": 0,
+    "sleeves": "#1d4fc4", "cuffs": "#da291c", "collar": "#ffffff",
+    "shorts": "#1d4fc4", "shortsTrim": "#ffffff",
+    "socks": "#1d4fc4", "socksTrim": "#ffffff",
+    "number": "#ffffff",
+    "notes": "Royal blue with tonal wave pattern (1988 homage), red and white detailing, blue shorts and socks."
+  }
+}

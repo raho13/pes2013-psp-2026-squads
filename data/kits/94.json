@@ -1,0 +1,22 @@
+{
+  "club": "Sevilla",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: footyheadlines only (adidas release reports); shorts and socks not confirmed, club-traditional colours assumed; hex values approximated",
+  "home": {
+    "pattern": "plain", "c1": "#ffffff", "c2": "#ffffff", "stripes": 0,
+    "sleeves": "#ffffff", "cuffs": "#d4021d", "collar": "#d4021d",
+    "shorts": "#ffffff", "shortsTrim": "#d4021d",
+    "socks": "#ffffff", "socksTrim": "#d4021d",
+    "number": "#d4021d",
+    "notes": "White with red details and thin gold edging on collar and cuffs; shorts/socks assumed white."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#d4021d", "c2": "#d4021d", "stripes": 0,
+    "sleeves": "#d4021d", "cuffs": "#111111", "collar": "#111111",
+    "shorts": "#d4021d", "shortsTrim": "#111111",
+    "socks": "#d4021d", "socksTrim": "#111111",
+    "number": "#ffffff",
+    "notes": "Red with black collar and cuffs trimmed in beige; shorts/socks assumed red."
+  }
+}

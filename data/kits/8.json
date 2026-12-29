@@ -1,0 +1,22 @@
+{
+  "club": "Newcastle United",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: newcastleunited.com, Goal, footyheadlines (official adidas launches); sleeve/number colours assumed; hex values approximated",
+  "home": {
+    "pattern": "vstripes", "c1": "#ffffff", "c2": "#111111", "stripes": 4,
+    "sleeves": "#111111", "cuffs": "#2a6fdb", "collar": "#2a6fdb",
+    "shorts": "#111111", "shortsTrim": "#ffffff",
+    "socks": "#111111", "socksTrim": "#ffffff",
+    "number": "#ffffff",
+    "notes": "Black and white stripes of varying widths with blue collar/cuff detailing, black shorts and socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#14213d", "c2": "#14213d", "stripes": 0,
+    "sleeves": "#14213d", "cuffs": "#6ec1e4", "collar": "#6ec1e4",
+    "shorts": "#14213d", "shortsTrim": "#6ec1e4",
+    "socks": "#14213d", "socksTrim": "#6ec1e4",
+    "number": "#ffffff",
+    "notes": "Night navy with white and light 'vista blue' details and retro crest, navy shorts and socks."
+  }
+}

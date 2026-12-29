@@ -1,0 +1,22 @@
+{
+  "club": "Monaco",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "asmonaco.com + footballshirtculture + monacolife (Mizuno)",
+  "home": {
+    "pattern": "sash", "c1": "#ffffff", "c2": "#e2001a", "stripes": 0,
+    "sleeves": "#e2001a", "cuffs": "#ffffff", "collar": "#e2001a",
+    "shorts": "#e2001a", "shortsTrim": "#ffffff",
+    "socks": "#e2001a", "socksTrim": "#ffffff",
+    "number": "#c8a24a",
+    "notes": "Iconic red and white diagonal split (really a diagonal half, sash is the closest pattern), red shorts and socks."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#4b2a33", "c2": "#4b2a33", "stripes": 0,
+    "sleeves": "#4b2a33", "cuffs": "#c8a24a", "collar": "#4b2a33",
+    "shorts": "#4b2a33", "shortsTrim": "#c8a24a",
+    "socks": "#4b2a33", "socksTrim": "#c8a24a",
+    "number": "#c8a24a",
+    "notes": "Grape-brown shirt with purple highlights, polo collar and gold logos, brown shorts and socks."
+  }
+}

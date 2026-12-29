@@ -1,0 +1,36 @@
+{
+  "club": "Benfica",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "Footy Headlines / Football Shirt Culture 2026/27 adidas home and away release articles",
+  "home": {
+    "pattern": "plain",
+    "c1": "#e30613",
+    "c2": "#e30613",
+    "stripes": 0,
+    "sleeves": "#e30613",
+    "cuffs": "#ffffff",
+    "collar": "#ffffff",
+    "shorts": "#ffffff",
+    "shortsTrim": "#e30613",
+    "socks": "#e30613",
+    "socksTrim": "#ffffff",
+    "number": "#ffffff",
+    "notes": "Traditional red shirt with white trim (no black), white shorts with red side stripes, red socks."
+  },
+  "away": {
+    "pattern": "plain",
+    "c1": "#ffffff",
+    "c2": "#ffffff",
+    "stripes": 0,
+    "sleeves": "#ffffff",
+    "cuffs": "#e30613",
+    "collar": "#e30613",
+    "shorts": "#ffffff",
+    "shortsTrim": "#e30613",
+    "socks": "#ffffff",
+    "socksTrim": "#e30613",
+    "number": "#e30613",
+    "notes": "Retro white shirt with red accents, tonal shaded pattern and adidas Trefoil logo."
+  }
+}

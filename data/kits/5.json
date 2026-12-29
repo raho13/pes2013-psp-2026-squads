@@ -1,0 +1,22 @@
+{
+  "club": "Liverpool",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "WebSearch: liverpoolfc.com, ESPN, Flashscore (official adidas launches); hex values approximated",
+  "home": {
+    "pattern": "plain", "c1": "#a8102a", "c2": "#a8102a", "stripes": 0,
+    "sleeves": "#a8102a", "cuffs": "#ffffff", "collar": "#ffffff",
+    "shorts": "#a8102a", "shortsTrim": "#ffffff",
+    "socks": "#a8102a", "socksTrim": "#ffffff",
+    "number": "#ffffff",
+    "notes": "Deep 'active maroon' red with all-over white geometric fleck print (1989-91 homage), white trim, all red."
+  },
+  "away": {
+    "pattern": "plain", "c1": "#ffffff", "c2": "#ffffff", "stripes": 0,
+    "sleeves": "#ffffff", "cuffs": "#c8102e", "collar": "#c8102e",
+    "shorts": "#c8102e", "shortsTrim": "#ffffff",
+    "socks": "#ffffff", "socksTrim": "#c8102e",
+    "number": "#c8102e",
+    "notes": "Clean white with red and grey detailing (mid-80s homage), red shorts, white socks."
+  }
+}

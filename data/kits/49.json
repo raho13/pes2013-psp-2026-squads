@@ -1,0 +1,22 @@
+{
+  "club": "Lazio",
+  "season": "2026/27",
+  "conf": "search",
+  "source": "legaseriea.it + nss-sports + footyheadlines (Mizuno); shorts/socks colours assumed",
+  "home": {
+    "pattern": "plain", "c1": "#8fd0f2", "c2": "#8fd0f2", "stripes": 0,
+    "sleeves": "#8fd0f2", "cuffs": "#14234b", "collar": "#14234b",
+    "shorts": "#ffffff", "shortsTrim": "#14234b",
+    "socks": "#ffffff", "socksTrim": "#8fd0f2",
+    "number": "#14234b",
+    "notes": "Sky blue shirt with polo collar and navy accents, embossed tonal fabric."
+  },
+  "away": {
+    "pattern": "pinstripes", "c1": "#ffffff", "c2": "#8fd0f2", "stripes": 9,
+    "sleeves": "#ffffff", "cuffs": "#14234b", "collar": "#14234b",
+    "shorts": "#ffffff", "shortsTrim": "#8fd0f2",
+    "socks": "#ffffff", "socksTrim": "#14234b",
+    "number": "#14234b",
+    "notes": "White shirt with diagonal light blue and navy pinstripes, V-neck and striped cuffs."
+  }
+}
