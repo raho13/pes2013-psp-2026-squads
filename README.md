@@ -1,76 +1,108 @@
-# PES 2013 (PSP): 2026/27 squad update
+# PES 2013 (PSP) → 2026/27 update
 
-Node.js tools and data that update the squads in your own copy of *Pro Evolution Soccer 2013* for PSP to the 2026/27 season. Gameplay and graphics stay the same. Player data, squads and club names change.
+Updated squads, club names, kits and crests for your own copy of *Pro Evolution Soccer 2013* (PSP, `ULES01575`), brought to the 2026/27 season. Gameplay and graphics stay the same.
 
-> **Status: work in progress, not playable yet.** The full build passes every file-level check, but in PPSSPP the game stops at a black screen after the language selection. The cause is being investigated. An earlier test build that changed one player ran correctly.
+> For personal use only. The built ISO and game files are not shared.
 
-This repository contains no game image and no ready-made patch. You need your own legally obtained copy of the game.
+## Ready-made files
 
-## What changes
+| File | What it is |
+|---|---|
+| `build/pes2026-final-v7.iso` | The current game image (1.2 GB). SHA-256: `a24c3ff5bef77062be4c9572968d583f9f2b409996710d2b2196610b0ec55f4d` |
+| `build/TEXTURES/ULES01575/` | Kit and crest pack (PPSSPP texture replacement). It is separate from the ISO; without it kits and crests look like the original game |
+| `original/pes2013.iso` | The original game. Never modified; new ISOs are built from it |
+
+This folder is not a git repository: the files exist only on disk.
+
+## Installation
+
+### 1. Install the emulator
+
+Install [PPSSPP](https://www.ppsspp.org): from the Play Store on Android, from the official site on Windows. Open and close it once so that it creates its folders.
+
+### 2. Add the ISO file
+
+Copy `build/pes2026-final-v7.iso` to the device.
+
+- **Android:** any folder, for example the `PSP` folder. In this project the phone copy is `/sdcard/Psp/PES 2026 v7.iso`.
+- **Windows:** any folder.
+
+In PPSSPP, open that folder under **Games** and the game appears in the list.
+
+### 3. Add the kit and crest pack
+
+Copy the whole `build/TEXTURES/ULES01575/` folder to PPSSPP's memory stick folder:
+
+```
+PSP/TEXTURES/ULES01575/
+├── textures.ini
+├── kits/     kits
+└── logos/    crests
+```
+
+- **Android:** `PSP/TEXTURES/ULES01575/` (on this phone: `/sdcard/Psp/TEXTURES/ULES01575/`).
+- **Windows:** `memstick/PSP/TEXTURES/ULES01575/`.
+
+### 4. Turn on texture replacement
+
+In PPSSPP, enable **Settings → Tools → Developer tools → Replace textures**. Leave **Save new textures** off.
+
+### 5. Start the game
+
+- On first start, choose a language and dismiss the "Option File Not found" messages. The game asks you once to create a player card; this does not affect the squads.
+- An old PES save file can load old squads. Test a new version without an existing save.
+- On the Strip Selection screen, the right button switches between the 1st and 2nd strip.
+
+## What the mod contains
 
 | | Coverage |
 |---|---|
-| Clubs | 126 club slots: Premier League, La Liga, Serie A, Ligue 1, the Dutch league and other European clubs |
-| Champions League | All 36 clubs of the 2026/27 season |
+| Clubs | 126 clubs: the English, Spanish, Italian, French and Dutch leagues and other European clubs |
+| Added clubs | Sabah FK, Al Nassr (Ronaldo), Inter Miami (Messi) |
 | National teams | 60 teams, 23 players each |
-| Players | 3,904 records: name, 26 abilities, height, weight, age, preferred foot, positions, nationality and shirt number |
-| Club names | Names of the replaced clubs, in the game's menus |
+| Players | 3,900 records: name, 26 abilities, height, weight, age, foot, positions, nationality, shirt number, appearance |
+| Kits | Home and away kits for 10 clubs: Arsenal, Chelsea, Liverpool, Manchester City, Manchester United, PSG, Barcelona, Real Madrid, Bayern, Sabah |
+| Crests | Menu crests for 51 clubs: the 10 above, Al Nassr, Inter Miami and the 39 renamed clubs |
 
-Ligue 1 has 18 clubs but the game has 20 places, so Reims and Saint-Étienne fill the other two.
+Al Nassr takes the place of Viking FK ("Other leagues A"), and Inter Miami the place of Slovan Bratislava ("Other leagues B").
 
-**What stays the same**
+### Known limitations
 
-- Club crests and kits. New clubs take over slots with similar kit colours where possible.
-- Commentary, which does not say the new names.
-- Faces. Players who are new to the game get a generic face.
-- The fictional and classic teams.
+- Kits are painted from colours and patterns. Brand marks are approximations and sponsor names use a plain font. Chelsea and Sabah have no sponsor.
+- Goalkeeper kits and the preview on the Strip Selection screen are unchanged.
+- Al Nassr, Inter Miami and the other new clubs play in the kit of the slot they replaced.
+- The small crest of the renamed clubs (the in-match scoreboard) is still the old one.
+- Unlicensed clubs (Aston Villa, Everton and others) keep the game's fictional crests.
+- Commentary does not say the new players' names.
+- Abilities are not official ratings; they are estimates on the PES 2013 scale. Some weights are estimates.
 
-## Requirements
+## Rebuilding the ISO
 
-- [Node.js](https://nodejs.org). Developed with version 26; there are no npm dependencies.
-- The European PSP release, disc ID `ULES01575`, as an ISO file.
-- About 3 GB of free disk space.
-- [PPSSPP](https://www.ppsspp.org) to run the result.
+Requirements: [Node.js](https://nodejs.org) (developed with version 26, no npm packages), the original ISO as `original/pes2013.iso` (1221951488 bytes, SHA-256 `7c5ff6ecd638b0840d5f3d132725b280cd859e347b7368acd78bc0d44111868b`), and about 3 GB of free space.
 
-The tools use fixed offsets, so other releases will not work. Your ISO should match:
+Run everything from the project folder:
 
 ```
-Size     1221951488 bytes
-SHA-256  7c5ff6ecd638b0840d5f3d132725b280cd859e347b7368acd78bc0d44111868b
+node tools/build.mjs build/name.iso --dry
+node tools/build.mjs build/name.iso
+node tools/verify-iso.mjs build/name.iso
 ```
 
-## Build
+- `--dry` prepares everything and writes no ISO.
+- `build.mjs` only reads the original, refuses to overwrite an existing file, and compares the whole image with the original at the end.
+- `verify-iso.mjs` reads the ISO back and compares it with `data/`.
 
-Run everything from the repository root.
+### Rebuilding the kit and crest pack
 
-1. Create the folders that are not in the repository:
+```
+cd work/tex
+node ../../tools/kit-paint.mjs
+node mkrep.mjs
+```
 
-   ```
-   mkdir -p original build work data/cache
-   ```
+The result is in `work/tex/rep/`; copy it to `build/TEXTURES/ULES01575/` and to the device. Details are in `DAVAM.md`.
 
-   In Windows PowerShell: `mkdir original, build, work, data/cache`
-
-2. Copy your ISO to `original/pes2013.iso`.
-
-3. Do a dry run. It prepares all changes and writes no ISO:
-
-   ```
-   node tools/build.mjs build/pes2026.iso --dry
-   ```
-
-4. Build, then read the result back and compare it with the data:
-
-   ```
-   node tools/build.mjs build/pes2026.iso
-   node tools/verify-iso.mjs build/pes2026.iso
-   ```
-
-`build.mjs` only reads the original ISO and refuses to overwrite an existing output file. After writing, it compares the whole image with the original and fails if anything changed outside the intended files.
-
-Old save files can contain old squads. Test a new build without loading an existing PES save.
-
-## Edit the squads
+## Editing the squads
 
 Each club is one file, `data/clubs/<slot>.json`. Slot numbers are listed in `data/slots.txt`. A player looks like this:
 
@@ -81,7 +113,7 @@ Each club is one file, `data/clubs/<slot>.json`. Slot numbers are listed in `dat
 | Field | Meaning |
 |---|---|
 | `short` | Name shown in the game: up to 15 characters, `A-Z`, space, `.`, `'`, `-` |
-| `nat` | Three-letter nationality code, listed in `tools/schema.mjs` |
+| `nat` | Three-letter nationality code (`tools/schema.mjs`) |
 | `no` | Shirt number, unique within the club |
 | `pos`, `alt` | Main position and other playable positions |
 | `foot` | `L` or `R` |
@@ -89,7 +121,7 @@ Each club is one file, `data/clubs/<slot>.json`. Slot numbers are listed in `dat
 | `wsrc` | Origin of the weight: `source`, `search` or `est` (estimated) |
 | `s` | 26 abilities, in the order given in `data/ref.md` |
 
-The file also holds the club name (`team`) and the starting eleven (`xi`). National teams are in `data/nations/<n>.json`. A `ref` such as `"80:RODRI"` points to a player in a club file.
+The file also holds the club name (`team`) and the starting eleven (`xi`). National teams are in `data/nations/<n>.json`; `"ref":"80:RODRI"` points to a player in a club file. Appearance data is in `data/looks/`.
 
 Check a file after editing it:
 
@@ -98,83 +130,38 @@ node tools/validate-club.mjs 80
 node tools/validate-nation.mjs 26
 ```
 
-## Repository layout
+## Folders
 
 | Path | Contents |
 |---|---|
-| `data/clubs`, `data/nations` | Final squads used by the build |
-| `data/in`, `data/nin`, `data/squads.json` | Source squads collected from Wikipedia |
-| `data/ref.md` | Ability scale taken from the original game |
-| `data/PROMPT*.md` | Instructions given to the AI agents that prepared the squads |
-| `tools/` | Build, validation, data collection and research scripts |
-| `notes/` | Script output and research notes, partly in Azerbaijani |
+| `build/` | The current ISO and the texture pack |
+| `original/` | The original ISO |
+| `data/clubs`, `data/nations` | Squads used by the build |
+| `data/looks` | Player appearance data |
+| `data/kits` | Kit colours and patterns |
+| `data/in`, `data/nin` | Source squads collected from Wikipedia |
+| `data/clubs-backup` | Old files of the replaced clubs |
+| `tools/` | Build, validation and research scripts |
+| `work/tex`, `work/logos` | Kit and crest work (dumps, painting, the pack) |
+| `emu/` | PPSSPP for testing on the PC |
+| `notes/` | Research notes |
+| `DAVAM.md` | Progress log and technical notes, in Azerbaijani; read it first in a new session |
 
-Main scripts:
+## Data sources
 
-| Script | Purpose |
-|---|---|
-| `build.mjs` | Builds the ISO |
-| `verify-iso.mjs` | Reads an ISO back and compares it with `data/` |
-| `validate-club.mjs`, `validate-nation.mjs` | Check one squad file |
-| `audit.mjs`, `qa-clubs.mjs` | Look for duplicates and suspicious values |
-| `kitmap.mjs` | Maps clubs to game slots by kit colour |
-| `cpk.mjs`, `layla.mjs` | Read CPK archives; compress CRILAYLA data |
-| `sections.mjs` | Extracts the player database to `work/`, which some research scripts need |
-| `fetch-squads.mjs`, `fetch-nations.mjs` | Collect squads from Wikipedia, with rate limiting |
-| `logo-*.mjs` | Texture research; kit textures are only partly decoded |
+- **Squads, heights, birth dates:** mainly Wikipedia, as of December 2026.
+- **Weights:** from web searches; some are estimates.
+- **Abilities:** not official ratings; rated on the PES 2013 scale. EA and sofifa data is not used.
+- **Crests:** Wikipedia and Wikimedia Commons. They are the clubs' trademarks, used for personal use only.
+- **Kits:** colours follow 2026/27 kit news; hex values are approximate.
 
-## Data sources and accuracy
+## File format (short)
 
-- **Squads, heights and birth dates** come mainly from Wikipedia, as of December 2026.
-- **Weights** come mostly from web searches. Some are estimates. Suspicious heights and weights were compared with Wikipedia, FC 27 or FC 26, and eFootball; the changes are listed in `notes/qa-fixes.txt`.
-- **Abilities are not official ratings.** AI agents estimated them on the PES 2013 scale.
-- **Preferred feet, some shirt numbers and some starting elevens** may be wrong, especially for smaller national teams.
-- Tanzania and Mauritania have no nationality code in the game, so the nearest available code is used.
-
-## File format notes
-
-These were worked out by comparing the data with known players. Fields not listed here are unknown or uncertain.
-
-**Archives.** `USRDIR/0TEXT.cpk` starts at sector 129328. Its files 46 and 47 both hold the main database, and the build patches both. `USRDIR/OVER.cpk` starts at sector 56560 and holds the team names in files 4 to 18, except 8, 10 and 14.
-
-**Database.** Each file has seven zlib-compressed sections:
-
-| Section | Contents |
-|---|---|
-| 0 | 4,941 player records of 124 bytes |
-| 1 | 75 national squads of 23 players (`u16` player index) |
-| 2 | 139 club squads of 32 players (`u16` player index, 0 = empty) |
-| 3 | National shirt numbers, minus 1 |
-| 4 | Club shirt numbers, minus 1 (`0xff` = empty) |
-| 5, 6 | Unknown |
-
-The first 11 players of a squad are the starting eleven.
-
-**Player record**
-
-| Byte | Meaning |
-|---|---|
-| 0–31 | Name, UTF-16LE |
-| 32–47 | Name, Latin |
-| 48–51 | Player ID |
-| 52, bit 0 | 1 = left-footed |
-| 53, bits 4–7 | Main position: 0 GK, 3 CB, 4 SB, 5 DMF, 6 WB, 7 CMF, 8 SMF, 9 AMF, 10 WF, 11 SS, 12 CF |
-| 54–79, low 7 bits | The 26 abilities |
-| 54, 56–65, bit 7 | Playable positions: GK, CB, SB, DMF, WB, CMF, SMF, AMF, WF, SS, CF |
-| 88, low 6 bits | Height minus 148 cm |
-| 89, low 7 bits | Weight in kg |
-| 99–102 | Special face and hair |
-| 112 | Nationality |
-| 113, bits 1–5 | Age minus 15 |
-
-## Known issues and next steps
-
-- [ ] Fix the black screen after the language selection
-- [ ] Test squads, abilities and shirt numbers in the game
-- [ ] Add current crests and kits, possibly through PPSSPP texture replacement
+- `USRDIR/0TEXT.cpk` starts at sector 129328; files 46 and 47 both hold the main database, and the build patches both.
+- `USRDIR/OVER.cpk` starts at sector 56560; team names are in files 4 to 18 (except 8, 10 and 14).
+- The database has seven zlib sections: 0 players (124 bytes each), 1 national squads, 2 club squads, 3 and 4 shirt numbers.
+- Player record fields, appearance bytes and the points to watch when building an ISO are described in `DAVAM.md`.
 
 ## Legal
 
-This is an unofficial fan project for personal use. It is not affiliated with or endorsed by Konami, or by any club, league or federation. *Pro Evolution Soccer* and all club names are trademarks of their owners.
-
-Do not upload game images, built ISOs or extracted game files here, and do not share them in issues.
+This is an unofficial fan project for personal use. It is not affiliated with Konami or with any club, league or federation. *Pro Evolution Soccer* and all club names are trademarks of their owners. Game files, built ISOs and extracted files are not shared.
