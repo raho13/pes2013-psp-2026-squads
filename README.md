@@ -8,11 +8,10 @@ Updated squads, club names, kits and crests for your own copy of *Pro Evolution 
 
 | File | What it is |
 |---|---|
-| `build/pes2026-final-v7.iso` | The current game image (1.2 GB). SHA-256: `a24c3ff5bef77062be4c9572968d583f9f2b409996710d2b2196610b0ec55f4d` |
+| `patch/pes2026-v7.ppf` | The mod as a patch (0.9 MB, PPF 3.0). Apply it to your own original ISO |
+| `build/pes2026-final-v7.iso` | The patched game image (1.2 GB). Not in the repository; you create it in step 2. SHA-256: `a24c3ff5bef77062be4c9572968d583f9f2b409996710d2b2196610b0ec55f4d` |
 | `build/TEXTURES/ULES01575/` | Kit and crest pack (PPSSPP texture replacement). It is separate from the ISO; without it kits and crests look like the original game |
-| `original/pes2013.iso` | The original game. Never modified; new ISOs are built from it |
-
-This folder is not a git repository: the files exist only on disk.
+| `original/pes2013.iso` | The original game. Not in the repository, use your own copy. Never modified; new ISOs are built from it |
 
 ## Installation
 
@@ -20,9 +19,21 @@ This folder is not a git repository: the files exist only on disk.
 
 Install [PPSSPP](https://www.ppsspp.org): from the Play Store on Android, from the official site on Windows. Open and close it once so that it creates its folders.
 
-### 2. Add the ISO file
+### 2. Patch your ISO and add it
 
-Copy `build/pes2026-final-v7.iso` to the device.
+You need your own copy of the European release (`ULES01575`), exactly 1221951488 bytes, SHA-256 `7c5ff6ecd638b0840d5f3d132725b280cd859e347b7368acd78bc0d44111868b`. The patch does not work with other releases or with CSO files.
+
+With [Node.js](https://nodejs.org), put your ISO at `original/pes2013.iso`, create the `build` folder if it does not exist, and run this from the project folder:
+
+```
+node tools/patch.mjs apply original/pes2013.iso patch/pes2026-v7.ppf build/pes2026-final-v7.iso
+```
+
+The script checks your ISO first, leaves it unchanged and writes a new file. The SHA-256 it prints at the end must match the one in the table above.
+
+Without Node.js, use any patcher that supports PPF 3.0. Such tools may change the ISO in place, so work on a copy, and check the SHA-256 of both the original and the result yourself.
+
+Then copy `build/pes2026-final-v7.iso` to the device.
 
 - **Android:** any folder, for example the `PSP` folder. In this project the phone copy is `/sdcard/Psp/PES 2026 v7.iso`.
 - **Windows:** any folder.
@@ -134,6 +145,7 @@ node tools/validate-nation.mjs 26
 
 | Path | Contents |
 |---|---|
+| `patch/` | The mod as a PPF patch |
 | `build/` | The current ISO and the texture pack |
 | `original/` | The original ISO |
 | `data/clubs`, `data/nations` | Squads used by the build |
