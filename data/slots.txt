@@ -101,14 +101,14 @@
 100|GNK Dinamo Zagreb|
 101|SK Slavia Prague|new
 102|F.C. Copenhagen|
-103|Viking FK|new
+103|Al-Nassr FC|new
 104|FC Bayern Munich|
 105|FC Schalke 04|
 106|AEK Athens F.C.|
 107|Olympiacos F.C.|
 108|Borussia Dortmund|new
 109|PAOK FC|
-110|ŠK Slovan Bratislava|new
+110|Inter Miami CF|new
 111|S.L. Benfica|
 112|S.C. Braga|
 113|FC Porto|

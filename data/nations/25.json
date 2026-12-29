@@ -1,5 +1,4 @@
-{"players":[
-{"ref":"79:OBLAK","no":1,"xi":true},
+{"players":[{"ref":"79:OBLAK","no":1,"xi":true},
 {"ref":"84:DRKUSIC","no":21,"xi":true},
 {"ref":"18:BIJOL","no":6,"xi":true},
 {"short":"KARNICNIK","name":"Žan Karničnik","nat":"SVN","no":2,"xi":true,"pos":"SB","alt":["WB","SMF"],"foot":"R","h":184,"w":77,"wsrc":"search","dob":"1994-09-18","s":[70,68,76,82,79,78,75,76,74,77,72,73,74,75,64,76,64,60,68,70,76,75,74,72,72,50]},
@@ -20,6 +19,5 @@
 {"short":"VERBIC","name":"Benjamin Verbič","nat":"SVN","no":7,"xi":false,"pos":"SMF","alt":["WF","SS"],"foot":"R","h":179,"w":70,"wsrc":"search","dob":"1993-11-27","s":[75,46,72,74,77,78,76,79,79,78,74,73,74,74,75,79,76,69,75,68,72,72,78,79,73,50]},
 {"short":"HORVAT","name":"Tomi Horvat","nat":"SVN","no":19,"xi":false,"pos":"CMF","alt":["AMF","SMF"],"foot":"L","h":175,"w":68,"wsrc":"search","dob":"1999-03-24","s":[74,56,70,82,75,77,74,80,79,77,79,76,79,76,73,78,75,77,79,62,70,76,79,74,71,50]},
 {"short":"BEGIC","name":"Tjaš Begić","nat":"SVN","no":14,"xi":false,"pos":"AMF","alt":["WF","SMF"],"foot":"R","h":175,"w":70,"wsrc":"est","dob":"2003-06-30","s":[72,43,69,75,78,80,71,81,80,79,74,72,72,72,71,75,73,69,74,62,71,69,79,77,67,50]},
-{"ref":"110:SPORAR","no":9,"xi":false},
-{"short":"CELAR","name":"Žan Celar","nat":"SVN","no":27,"xi":false,"pos":"CF","alt":["SS"],"foot":"R","h":186,"w":82,"wsrc":"search","dob":"1999-03-14","s":[77,38,82,76,75,73,78,72,74,74,71,70,66,69,77,81,77,68,67,78,78,72,75,81,71,50]}
-]}
+{"short":"SPORAR","name":"Andraž Šporar","nat":"SVN","no":9,"pos":"CF","alt":["SS"],"foot":"R","h":186,"w":82,"wsrc":"search","dob":"1994-02-27","s":[80,37,81,77,77,75,81,74,75,75,72,70,68,70,79,81,79,65,67,77,77,76,76,83,77,50],"xi":false},
+{"short":"CELAR","name":"Žan Celar","nat":"SVN","no":27,"xi":false,"pos":"CF","alt":["SS"],"foot":"R","h":186,"w":82,"wsrc":"search","dob":"1999-03-14","s":[77,38,82,76,75,73,78,72,74,74,71,70,66,69,77,81,77,68,67,78,78,72,75,81,71,50]}]}
