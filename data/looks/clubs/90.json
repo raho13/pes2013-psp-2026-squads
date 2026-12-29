@@ -1,0 +1,194 @@
+[
+ {
+  "name": "Sergio Herrera",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Aitor Fernández",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Alejandro Catena",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Enzo Boyomo",
+  "skin": 6,
+  "hair": "short",
+  "hcol": "black",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Jorge Herrando",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Rockson Yeboah",
+  "skin": 6,
+  "hair": "short",
+  "hcol": "black",
+  "beard": "none",
+  "conf": "guess"
+ },
+ {
+  "name": "Valentin Rosier",
+  "skin": 4,
+  "hair": "short_fade",
+  "hcol": "black",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Iñigo Arguibide",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "none",
+  "conf": "guess"
+ },
+ {
+  "name": "Abel Bretones",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Diego Rico",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Lucas Torró",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Jon Moncayola",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "light_brown",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Iker Muñoz",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "none",
+  "conf": "guess"
+ },
+ {
+  "name": "Asier Osambela",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "none",
+  "conf": "guess"
+ },
+ {
+  "name": "Mauro Echegoyen",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "none",
+  "conf": "guess"
+ },
+ {
+  "name": "Moi Gómez",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Aimar Oroz",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "brown",
+  "beard": "none",
+  "conf": "known"
+ },
+ {
+  "name": "Rubén García",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Kike Barja",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Raúl Moro",
+  "skin": 2,
+  "hair": "short_fade",
+  "hcol": "dark_brown",
+  "beard": "none",
+  "conf": "known"
+ },
+ {
+  "name": "Jonathan Dubasin",
+  "skin": 4,
+  "hair": "short",
+  "hcol": "black",
+  "beard": "stubble",
+  "conf": "guess"
+ },
+ {
+  "name": "Romain Del Castillo",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Ante Budimir",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Raúl García de Haro",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "beard",
+  "conf": "known"
+ }
+]

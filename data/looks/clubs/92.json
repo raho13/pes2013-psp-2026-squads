@@ -1,0 +1,210 @@
+[
+ {
+  "name": "Thibaut Courtois",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Raúl Asencio",
+  "skin": 2,
+  "hair": "short_fade",
+  "hcol": "dark_brown",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Éder Militão",
+  "skin": 4,
+  "hair": "short_fade",
+  "hcol": "black",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Dean Huijsen",
+  "skin": 2,
+  "hair": "medium",
+  "hcol": "light_brown",
+  "beard": "none",
+  "conf": "known"
+ },
+ {
+  "name": "Jude Bellingham",
+  "skin": 4,
+  "hair": "short_fade",
+  "hcol": "black",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Eduardo Camavinga",
+  "skin": 5,
+  "hair": "dreads",
+  "hcol": "black",
+  "beard": "none",
+  "conf": "known"
+ },
+ {
+  "name": "Vinícius Júnior",
+  "skin": 6,
+  "hair": "short_fade",
+  "hcol": "black",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Federico Valverde",
+  "skin": 2,
+  "hair": "short_fade",
+  "hcol": "light_brown",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Endrick",
+  "skin": 5,
+  "hair": "short_fade",
+  "hcol": "black",
+  "beard": "none",
+  "conf": "known"
+ },
+ {
+  "name": "Kylian Mbappé",
+  "skin": 5,
+  "hair": "shaved",
+  "hcol": "black",
+  "beard": "none",
+  "conf": "known"
+ },
+ {
+  "name": "Rodrygo",
+  "skin": 4,
+  "hair": "short_fade",
+  "hcol": "black",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Trent Alexander-Arnold",
+  "skin": 4,
+  "hair": "short_fade",
+  "hcol": "black",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Andriy Lunin",
+  "skin": 2,
+  "hair": "short_fade",
+  "hcol": "dark_brown",
+  "beard": "none",
+  "conf": "known"
+ },
+ {
+  "name": "Aurélien Tchouaméni",
+  "skin": 6,
+  "hair": "shaved",
+  "hcol": "black",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Arda Güler",
+  "skin": 2,
+  "hair": "short_fade",
+  "hcol": "dark_brown",
+  "beard": "none",
+  "conf": "known"
+ },
+ {
+  "name": "Ibrahima Konaté",
+  "skin": 6,
+  "hair": "short_fade",
+  "hcol": "black",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Marc Cucurella",
+  "skin": 2,
+  "hair": "long",
+  "hcol": "dark_brown",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Álvaro Carreras",
+  "skin": 2,
+  "hair": "short_fade",
+  "hcol": "dark_brown",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Carlos Espí",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "none",
+  "conf": "guess"
+ },
+ {
+  "name": "Bernardo Silva",
+  "skin": 2,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Brahim Díaz",
+  "skin": 3,
+  "hair": "short_fade",
+  "hcol": "black",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Antonio Rüdiger",
+  "skin": 5,
+  "hair": "shaved",
+  "hcol": "black",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Ferland Mendy",
+  "skin": 6,
+  "hair": "shaved",
+  "hcol": "black",
+  "beard": "beard",
+  "conf": "known"
+ },
+ {
+  "name": "Denzel Dumfries",
+  "skin": 5,
+  "hair": "short_fade",
+  "hcol": "black",
+  "beard": "stubble",
+  "conf": "known"
+ },
+ {
+  "name": "Yan Diomande",
+  "skin": 6,
+  "hair": "dreads",
+  "hcol": "black",
+  "beard": "none",
+  "conf": "known"
+ },
+ {
+  "name": "Thiago Pitarch",
+  "skin": 3,
+  "hair": "short",
+  "hcol": "dark_brown",
+  "beard": "none",
+  "conf": "guess"
+ }
+]

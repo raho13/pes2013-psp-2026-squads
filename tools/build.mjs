@@ -8,6 +8,7 @@ import { openCpk, unpack } from './cpk.mjs'
 import { check } from './validate-club.mjs'
 import { slotOf, clubAt } from './kitmap.mjs'
 import { STATS, POS, POSBIT, NAT } from './schema.mjs'
+import { applyRecord, decodeRecord, validate } from './appearance.mjs'
 const src = 'original/pes2013.iso', T = 129328, O = 56560, out = process.argv[2], dry = process.argv.includes('--dry')
 const PN = Object.fromEntries(Object.entries(POS).map(([a, b]) => [b, a])), NEW = new Set(readFileSync('data/slots.txt', 'utf8').split('\n').filter((l) => /\|new/.test(l)).map((l) => +l.split('|')[0]))
 const c = openCpk(src, T), file = (id) => c.files.find((f) => f.id === id)
@@ -24,10 +25,13 @@ const lock = new Set([...oldC.slice(126).flat(), ...oldN.slice(60).flat(), 0]) /
 const clubIdx = new Set(oldC.slice(0, 126).flat()), avail = new Set(); for (let i = 1; i < nP; i++) if (!lock.has(i) && clubIdx.has(i)) avail.add(i)
 const natOnly = new Set(oldN.slice(0, 60).flat().filter((i) => !lock.has(i) && !clubIdx.has(i))); for (let i = 1; i < nP; i++) if (!lock.has(i) && !clubIdx.has(i) && !natOnly.has(i)) avail.add(i)
 const norm = (s) => s.normalize('NFD').replace(/[^A-Za-z]/g, '').toUpperCase(), grp = (p) => p === 'GK' ? 0 : ['CB', 'SB', 'WB'].includes(p) ? 1 : ['DMF', 'CMF', 'SMF', 'AMF'].includes(p) ? 2 : 3
-const people = Object.entries(clubs).flatMap(([k, j]) => j.players.map((p) => ({ ...p, club: +k })))
+// real görünüş: data/looks/{clubs,nations}/K.json (mənbə ilə eyni sıra), oyun dəyərlərinə çevirmə cədvəli: data/look-map.json
+const LM = existsSync(process.env.LOOKMAP || 'data/look-map.json') ? JSON.parse(readFileSync(process.env.LOOKMAP || 'data/look-map.json', 'utf8')) : null
+const looks = (d, k) => existsSync(`data/looks/${d}/${k}.json`) ? JSON.parse(readFileSync(`data/looks/${d}/${k}.json`, 'utf8')) : []
+const people = Object.entries(clubs).flatMap(([k, j]) => { const L = looks('clubs', k); return j.players.map((p, i) => ({ ...p, club: +k, look: L[i] })) })
 const nations = {}; for (let n = 0; n < 60; n++) if (existsSync(`data/nations/${n}.json`)) nations[n] = JSON.parse(readFileSync(`data/nations/${n}.json`, 'utf8'))
 const byRef = new Map(people.map((p) => [p.club + ':' + p.short, p]))
-for (const n in nations) for (const e of nations[n].players) if (!e.ref) { e.o = { ...e, club: -1 }; people.push(e.o) }
+for (const n in nations) { const L = looks('nations', n); nations[n].players.forEach((e, i) => { if (!e.ref) { e.o = { ...e, club: -1, look: L[i] }; people.push(e.o) } }) }
 // 2. eyni adam bazada varmı: soyad + millət + yaş
 const byName = new Map(); for (let i = 1; i < nP; i++) if (!lock.has(i)) { const k = norm(lat(i)); (byName.get(k) || byName.set(k, []).get(k)).push(i) }
 const age12 = (i) => ((R(i)[113] >> 1) & 31) + 15
@@ -50,6 +54,11 @@ for (const pass of [0, 1, 2, 3, 4, 5]) for (const p of people) {
 for (const p of people) if (!p.idx) { const i = natPool.shift(); if (!i) throw new Error('yazı çatmır'); natOnly.delete(i); p.idx = i }
 // 4. yazma
 const CARD = Array.from({ length: 13 }, (_, j) => 66 + j)
+const GEN = new Map([[-1, []]]); for (let i = 1; i < nP; i++) if (!(R(i)[99] & 0x40)) { GEN.get(-1).push(i); const k = R(i)[112]; (GEN.get(k) || GEN.set(k, []).get(k)).push(i) }
+// üz quruluşu (115–123) üçün donor: orijinalda "Build" üzlü, eyni dəri rəngli (mümkünsə eyni millətdən) oyunçu
+const BG = new Map(); for (let i = 1; i < nP; i++) { const o = decodeRecord(R(i)); if (o.faceType === 0 && !o.specialHair) for (const k of [o.skin + '|' + R(i)[112], '' + o.skin]) (BG.get(k) || BG.set(k, []).get(k)).push(i) }
+const EA = new Set(['JPN', 'KOR', 'PRK', 'CHN']), pick = (a, p, salt) => a[((p.idx * 7919 + salt * 104729) >>> 0) % a.length]
+const looked = new Set()
 function write(b, p) {
   const r = b.subarray(p.idx * 124, p.idx * 124 + 124)
   r.fill(0, 0, 48); r.write(p.short, 0, 'utf16le'); r.write(p.short, 32, 'latin1')
@@ -59,7 +68,18 @@ function write(b, p) {
   if (!p.same) for (const o of CARD) r[o] &= 127
   r[52] = (r[52] & 0xfe) | (p.foot === 'L' ? 1 : 0); r[88] = (r[88] & 0xc0) | (p.h - 148); r[89] = (r[89] & 0x80) | p.w
   const dob = new Date(p.dob), age = Math.floor((new Date('2026-12-28') - dob) / 31557600000); r[113] = (r[113] & 0xc1) | (Math.max(0, Math.min(31, age - 15)) << 1); r[112] = p.code
-  if (!p.same && r[99] & 0x40) { r[99] = 0; r[100] = 0x0f; r[101] = r[101] & 0x80; r[102] &= ~2 }
+  // Xüsusi üz silinəndə görünüş blokunun (90–111) qalan baytları "adi üz" üçün etibarsız qalır və oyun model yükləyərkən çökür
+  // (2026-12-28, PPSSPP-də yoxlanıb). Ona görə blok bütövlükdə orijinaldakı adi üzlü oyunçudan (mümkünsə eyni millətdən) götürülür.
+  if (!p.same && r[99] & 0x40) { const pool = GEN.get(p.code) || GEN.get(-1); R(pool[(p.idx * 7919) % pool.length]).copy(r, 90, 90, 112) }
+  // Real görünüş (2026-12-29): dəri, saç, saç rəngi, saqqal. Üz "Build" tipinə keçirilir, forması eyni dəri rəngli donordan gəlir.
+  if (!p.same && p.look && LM) {
+    const L = p.look, sk = EA.has(p.nat) && L.skin <= 3 ? 1 : L.skin === 2 ? 0 : LM.skin[L.skin], dark = sk === 2 || sk === 5 || sk === 3, d = BG.get(sk + '|' + p.code) || BG.get('' + sk)
+    if (d) R(pick(d, p, 1)).copy(r, 115, 115, 124)
+    const [hairR, hairG, hairB] = pick(LM.hairRGB[L.hcol], p, 2)
+    applyRecord(r, { skin: sk, faceType: 0, faceId: 0, specialHair: 0, hair: pick(L.hair === 'afro' ? LM.hair.afro.filter((c) => c !== 1041) : LM.hair[L.hair], p, 3), hairColour: 62, hairR, hairG, hairB, beardType: pick(L.beard === 'stubble' && dark ? [115, 107] : LM.beard[L.beard], p, 4), beardColour: L.hcol === 'grey' ? LM.beardColour.grey : L.hcol === 'bleached' ? (dark ? LM.beardColour.bleachedDarkSkin : LM.beardColour.bleached) : LM.beardColour.default })
+    const e = validate(decodeRecord(r)).filter((x) => !/^(height|weight)=/.test(x)); if (e.length) throw new Error(p.short + ': ' + e.join('; '))
+    looked.add(p.idx)
+  }
 }
 for (const d of dbs) for (const p of people) write(d.sec[0].data, p)
 // 5. heyətlər
@@ -88,11 +108,11 @@ for (let n = 0; n < 60; n++) {
   if (new Set(L).size !== 23 || L.some((x) => !x)) throw new Error('milli ' + n + ' ' + L.length)
   for (const d of dbs) for (let q = 0; q < 23; q++) { d.sec[1].data.writeUInt16LE(L[q], (n * 23 + q) * 2); if (nums) d.sec[3].data[n * 23 + q] = nums[q] - 1 }
 }
-console.log({ oyuncu: people.length, evvelkiYazi: same, bosQalan: avail.size }, 'millilərdə 2012 oyunçusu (sıra:say):', rep.filter((x) => x[1]).map((x) => x.join(':')).join(' '))
+console.log({ oyuncu: people.length, evvelkiYazi: same, gorunusYazilan: looked.size, bosQalan: avail.size }, 'millilərdə 2012 oyunçusu (sıra:say):', rep.filter((x) => x[1]).map((x) => x.join(':')).join(' '))
 // 6. bazanı yenidən yığ
 const plan = [], dz = promisify(deflate), best = async (d) => (await Promise.all([8, 9].flatMap((memLevel) => [0, 1].map((strategy) => dz(d, { level: 9, memLevel, strategy }))))).sort((a, b) => a.length - b.length)[0]
 const Zs = await Promise.all(dbs.map((d) => Promise.all(d.sec.map((x) => best(x.data)))))
-const packW = async (b, size) => { const f = 'data/cache/layla-' + createHash('md5').update(b).update(String(size)).digest('hex'); if (existsSync(f)) return { buf: readFileSync(f) }; return new Promise((ok, no) => { const w = new Worker(new URL('./layla-worker.mjs', import.meta.url), { workerData: { b, size } }); w.on('message', (m) => { if (m.buf) { m.buf = Buffer.from(m.buf); writeFileSync(f, m.buf) } ok(m) }); w.on('error', no) }) }
+const packW = async (b, size) => { const f = 'data/cache/layla2-' + createHash('md5').update(b).update(String(size)).digest('hex'); if (existsSync(f)) return { buf: readFileSync(f) }; return new Promise((ok, no) => { const w = new Worker(new URL('./layla-worker.mjs', import.meta.url), { workerData: { b, size } }); w.on('message', (m) => { if (m.buf) { m.buf = Buffer.from(m.buf); writeFileSync(f, m.buf) } ok(m) }); w.on('error', no) }) }
 for (const d of dbs) {
   const cap = Math.ceil(d.raw.length / 2048) * 2048, o = Buffer.alloc(cap); d.raw.copy(o, 0, 0, d.raw.readUInt32LE(0x28) + 0x20); let q = d.raw.readUInt32LE(0x28) + 0x20
   d.sec.forEach((s, i) => { const z = Zs[dbs.indexOf(d)][i]; d.sec[i].z = z; o.writeUInt32LE(q - 0x20, 0x28 + 4 * i); const h = Buffer.from(s.head); h.writeUInt32LE(z.length, 4); if (q + 32 + z.length > d.raw.length) throw new Error(`#${d.id} sığmır: ${q + 32 + z.length} > ${d.raw.length} (bölmə ${i})`); h.copy(o, q); z.copy(o, q + 32); q = Math.ceil((q + 32 + z.length) / 16) * 16 })
