@@ -4,6 +4,10 @@ Updated squads, club names, kits and crests for your own copy of *Pro Evolution 
 
 > For personal use only. The built ISO and game files are not shared.
 
+## Google Drive
+
+[Download / view the project files on Google Drive](https://drive.google.com/file/d/1DrRIwVjPWsAukPZYRQIKWQuxBzPN_gSQ/view?usp=sharing)
+
 ## Ready-made files
 
 | File | What it is |
